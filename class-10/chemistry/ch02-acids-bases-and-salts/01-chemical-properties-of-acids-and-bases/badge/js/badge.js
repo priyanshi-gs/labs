@@ -1,0 +1,1 @@
+BADGE.create({title:"CHEMICAL PROPERTIES OF ACIDS AND BASES",chapter:2,topic:1,class:10,subject:"Chemistry",backLines:["Chemical properties of acids and bases"],formula:"NEUTRAL · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C-150,C+130],[C+150,C+130]],p.line,9);H.arrow(C-130,C+100,C+100,C-115,p.pos,12);H.sphere(C+100,C-115,28,-1);}});

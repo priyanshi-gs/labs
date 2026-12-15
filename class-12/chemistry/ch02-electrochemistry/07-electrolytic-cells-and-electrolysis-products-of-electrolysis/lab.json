@@ -1,0 +1,27 @@
+{
+  "slug": "07-electrolysis-c12",
+  "title": "Electrolytic cells and electrolysis, products of electrolysis",
+  "description": "Interactive experiment for Electrolytic cells and electrolysis, products of electrolysis.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 2,
+    "chapter": "Electrochemistry",
+    "topicNo": 7,
+    "topic": "Electrolytic cells and electrolysis, products of electrolysis"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "ELECTROLYSIS",
+    "description": "Interactive experiment for Electrolytic cells and electrolysis, products of electrolysis.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Electrolytic cells and electrolysis, products of electrolysis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "01-galvanic-cells-c12",
+  "title": "Electrochemical (galvanic) cells",
+  "description": "Interactive experiment for Electrochemical (galvanic) cells.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 2,
+    "chapter": "Electrochemistry",
+    "topicNo": 1,
+    "topic": "Electrochemical (galvanic) cells"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "GALVANIC CELL",
+    "description": "Interactive experiment for Electrochemical (galvanic) cells.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Electrochemical (galvanic) cells"
+  ]
+}

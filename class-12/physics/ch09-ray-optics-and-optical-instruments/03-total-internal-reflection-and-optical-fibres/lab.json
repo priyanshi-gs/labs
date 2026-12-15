@@ -1,0 +1,29 @@
+{
+  "slug": "total-internal-reflection-optical-fibres-c12",
+  "title": "Total internal reflection and optical fibres",
+  "description": "Total internal reflection occurs only when light travels from higher to lower refractive index and the incidence angle exceeds the critical angle.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I & II",
+    "chapterNo": 9,
+    "chapter": "Ray Optics and Optical Instruments",
+    "topicNo": 3,
+    "topic": "Total internal reflection and optical fibres"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Fibre Optics Lab",
+    "description": "Find the critical angle and see how total internal reflection guides light through an optical fibre.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Adjust core refractive index n₁ and observe the ray diagram and live measurement",
+    "Adjust cladding refractive index n₂ and observe the ray diagram and live measurement",
+    "Adjust incidence angle i and observe the ray diagram and live measurement"
+  ]
+}

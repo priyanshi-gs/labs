@@ -1,0 +1,29 @@
+{
+  "slug": "balancing-redox-reactions-oxidation-number-and-half-reaction-methods-c11",
+  "title": "Balancing redox reactions — oxidation number and half-reaction methods",
+  "description": "Explore balancing redox reactions — oxidation number and half-reaction methods: adjust the controls, observe how chemical quantities or particles respond, and compare the result with the governing relation.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part II",
+    "chapterNo": 7,
+    "chapter": "Redox Reactions",
+    "topicNo": 5,
+    "topic": "Balancing redox reactions — oxidation number and half-reaction methods"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Redox Reactions Explorer",
+    "description": "Explore Balancing redox reactions — oxidation number and half-reaction methods with its interactive chemical model.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore the model",
+    "Compare the result",
+    "Predict from the relation"
+  ]
+}

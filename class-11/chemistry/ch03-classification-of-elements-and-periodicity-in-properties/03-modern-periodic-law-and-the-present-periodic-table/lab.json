@@ -1,0 +1,29 @@
+{
+  "slug": "modern-periodic-law-and-the-present-periodic-table-c11",
+  "title": "Modern periodic law and the present periodic table",
+  "description": "Explore modern periodic law and the present periodic table: adjust the controls, observe how chemical quantities or particles respond, and compare the result with the governing relation.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 3,
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topicNo": 3,
+    "topic": "Modern periodic law and the present periodic table"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Classification of Elements and Periodicity in Properties Explorer",
+    "description": "Explore Modern periodic law and the present periodic table with its interactive chemical model.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore the model",
+    "Compare the result",
+    "Predict from the relation"
+  ]
+}

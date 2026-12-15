@@ -1,0 +1,29 @@
+{
+  "slug": "asexual-reproduction-fission-fragmentation-regeneration-budding-vegetative-propagation-spore-formation-c10",
+  "title": "Asexual reproduction — fission, fragmentation, regeneration, budding, vegetative propagation, spore formation",
+  "description": "Watch animated, labelled stages of binary and multiple fission, fragmentation, regeneration, budding, vegetative propagation and spore formation, and use N = k^(t/T) to see how fast one parent builds a population of genetically similar offspring.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "How do Organisms Reproduce?",
+    "topicNo": 2,
+    "topic": "Asexual reproduction — fission, fragmentation, regeneration, budding, vegetative propagation, spore formation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Asexual reproduction — fission, fragmentation, regeneration, budding, vegetative propagation, spore formation Explorer",
+    "description": "Demonstrate your understanding of Asexual reproduction — fission, fragmentation, regeneration, budding, vegetative propagation, spore formation.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Choose each asexual method (Amoeba, Plasmodium, Spirogyra, Planaria, Hydra, Bryophyllum, Rhizopus) and follow its labelled stages",
+    "Change cycle time, offspring per cycle and time elapsed to calculate the population with N = k^(t/T)",
+    "Predict and test how binary-fission numbers change from 12 h to 24 h, then compare methods on a log-scale graph"
+  ]
+}

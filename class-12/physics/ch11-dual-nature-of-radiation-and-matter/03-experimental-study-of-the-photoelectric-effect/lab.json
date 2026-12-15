@@ -1,0 +1,29 @@
+{
+  "slug": "experimental-study-photoelectric-effect-c12",
+  "title": "Experimental study of the photoelectric effect",
+  "description": "Collect simulated photocurrent data and examine how stopping potential and saturation current depend on light.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I & II",
+    "chapterNo": 11,
+    "chapter": "Dual Nature of Radiation and Matter",
+    "topicNo": 3,
+    "topic": "Experimental study of the photoelectric effect"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Photoelectric Data Studio",
+    "description": "Collect simulated photocurrent data and examine how stopping potential and saturation current depend on light.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Sweep anode voltage",
+    "Change light intensity",
+    "Compare two frequencies"
+  ]
+}

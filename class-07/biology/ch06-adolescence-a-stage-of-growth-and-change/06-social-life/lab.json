@@ -1,0 +1,19 @@
+{
+  "slug": "social-life-c7",
+  "title": "Social life in adolescence",
+  "description": "Explore social life through an interactive 3D Class 7 Biology model.",
+  "subject": "Biology",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Adolescence: A Stage of Growth and Change",
+    "topicNo": 6,
+    "topic": "Social life"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}

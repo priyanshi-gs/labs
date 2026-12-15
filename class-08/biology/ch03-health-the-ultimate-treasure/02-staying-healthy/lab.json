@@ -1,0 +1,19 @@
+{
+  "slug": "staying-healthy-c8",
+  "title": "Staying healthy",
+  "description": "Explore staying healthy through an interactive 3D Class 8 Biology model.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Health: The Ultimate Treasure",
+    "topicNo": 2,
+    "topic": "Staying healthy"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}

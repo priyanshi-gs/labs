@@ -1,0 +1,29 @@
+{
+  "slug": "what-are-life-processes-c10",
+  "title": "What are life processes",
+  "description": "Explore What are life processes through an interactive Class 10 Biology model.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Life Processes",
+    "topicNo": 1,
+    "topic": "What are life processes"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "What are life processes Explorer",
+    "description": "Demonstrate your understanding of What are life processes.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore What are life processes",
+    "Adjust values for What are life processes",
+    "Compare settings for What are life processes"
+  ]
+}

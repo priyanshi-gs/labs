@@ -1,0 +1,29 @@
+{
+  "slug": "chemical-properties-of-acids-and-bases-c10",
+  "title": "Chemical properties of acids and bases",
+  "description": "Add zinc, sodium carbonate, sodium hydrogencarbonate, sodium hydroxide or copper(II) oxide to dilute HCl or H2SO4 (and zinc to NaOH), see balanced equations, test the gas (H2 pop, CO2 limewater), follow pH with universal indicator and find the limiting reactant from moles.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Acids, Bases and Salts",
+    "topicNo": 1,
+    "topic": "Chemical properties of acids and bases"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Chemical properties of acids and bases Explorer",
+    "description": "Demonstrate your understanding of Chemical properties of acids and bases.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Compare reactions of acids with metals, carbonates, hydrogencarbonates, bases and metal oxides using balanced equations",
+    "Identify hydrogen (pop test) and carbon dioxide (limewater test) and track pH with universal indicator during neutralisation",
+    "Investigate how gas volume changes with mass of zinc or sodium carbonate and find when the acid becomes the limiting reactant"
+  ]
+}

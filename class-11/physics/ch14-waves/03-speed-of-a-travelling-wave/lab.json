@@ -1,0 +1,29 @@
+{
+  "slug": "speed-of-a-travelling-wave-c11",
+  "title": "Speed of a travelling wave",
+  "description": "Increase string tension and measure the resulting increase in wave speed.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 14,
+    "chapter": "Waves",
+    "topicNo": 3,
+    "topic": "Speed of a travelling wave"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Speed Of A Travelling Wave Explorer",
+    "description": "Complete the interactive Speed of a travelling wave model and interpret its measurable results.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Wave-speed string",
+    "Measure: v = √(T/μ)",
+    "Change a parameter and predict its effect"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "nervous-system-in-animals-c10",
+  "title": "Nervous system in animals",
+  "description": "Trace a nerve impulse from receptor through sensory neuron, spinal cord or brain and motor neuron to a muscle, and compare the response time of a reflex arc with a voluntary action.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "Control and Coordination",
+    "topicNo": 1,
+    "topic": "Nervous system in animals"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Nervous system in animals Explorer",
+    "description": "Demonstrate your understanding of Nervous system in animals.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Follow an animated impulse along a reflex arc and a voluntary pathway for heat, pain and light stimuli",
+    "Change nerve impulse speed and nerve length to see how response time is calculated",
+    "Predict and record trials comparing reflex and voluntary response times"
+  ]
+}

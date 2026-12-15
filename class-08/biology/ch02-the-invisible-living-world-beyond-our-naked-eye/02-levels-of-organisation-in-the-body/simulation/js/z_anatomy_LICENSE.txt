@@ -1,0 +1,21 @@
+Model Information:
+* title:	Splanchnology
+* source:	https://sketchfab.com/3d-models/splanchnology-5cfafb312f504815aa3fec55735607a6
+* author:	Z-Anatomy (https://sketchfab.com/Z-Anatomy)
+
+Model License:
+* license type:	CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+* requirements:	Author must be credited. Modified versions must have the same license. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Splanchnology" (https://sketchfab.com/3d-models/splanchnology-5cfafb312f504815aa3fec55735607a6) by Z-Anatomy (https://sketchfab.com/Z-Anatomy) licensed under CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)Model Information:
+* title:	Angiology
+* source:	https://sketchfab.com/3d-models/angiology-0caae8f894cc40b69f3f78adf14b9665
+* author:	Z-Anatomy (https://sketchfab.com/Z-Anatomy)
+
+Model License:
+* license type:	CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+* requirements:	Author must be credited. Modified versions must have the same license. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Angiology" (https://sketchfab.com/3d-models/angiology-0caae8f894cc40b69f3f78adf14b9665) by Z-Anatomy (https://sketchfab.com/Z-Anatomy) licensed under CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)

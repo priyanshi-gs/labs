@@ -1,0 +1,27 @@
+{
+  "slug": "03-nernst-equation-c12",
+  "title": "Nernst equation",
+  "description": "Interactive experiment for Nernst equation.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 2,
+    "chapter": "Electrochemistry",
+    "topicNo": 3,
+    "topic": "Nernst equation"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "NERNST EQUATION",
+    "description": "Interactive experiment for Nernst equation.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Nernst equation"
+  ]
+}

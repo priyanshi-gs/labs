@@ -1,0 +1,29 @@
+{
+  "slug": "reproductive-health-and-contraception-c10",
+  "title": "Reproductive health and contraception",
+  "description": "See where condoms, oral pills, Copper-T, vasectomy and tubectomy stop fertilisation, and how correct use and time change the chance of pregnancy and STI protection.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "How do Organisms Reproduce?",
+    "topicNo": 6,
+    "topic": "Reproductive health and contraception"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Reproductive health and contraception Explorer",
+    "description": "Demonstrate your understanding of Reproductive health and contraception.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Choose a contraceptive method and watch where it stops sperm or egg in the reproductive tract",
+    "Change correct use and time period to see yearly and cumulative pregnancy risk",
+    "Record trials over 5 years to find the method that prevents both pregnancy and STIs"
+  ]
+}

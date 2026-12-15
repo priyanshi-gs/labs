@@ -1,0 +1,29 @@
+{
+  "slug": "behaviour-of-gases-c11",
+  "title": "Behaviour of gases",
+  "description": "Heat a gas in an adjustable chamber and inspect the pressure-volume response.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 12,
+    "chapter": "Kinetic Theory",
+    "topicNo": 2,
+    "topic": "Behaviour of gases"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Behaviour Of Gases Explorer",
+    "description": "Complete the interactive Behaviour of gases model and interpret its measurable results.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Gas law chamber",
+    "Measure: PV = nRT",
+    "Change a parameter and predict its effect"
+  ]
+}

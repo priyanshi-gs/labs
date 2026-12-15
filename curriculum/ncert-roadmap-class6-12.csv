@@ -1,0 +1,1311 @@
+﻿Class,Subject,Book,Part,Chapter No,Chapter,Topic No,Topic
+12,Physics,Physics Part I & II,,1,Electric Charges and Fields,1,Electric charge and its properties
+12,Physics,Physics Part I & II,,1,Electric Charges and Fields,2,Conductors and insulators
+12,Physics,Physics Part I & II,,1,Electric Charges and Fields,3,Charging by induction
+12,Physics,Physics Part I & II,,1,Electric Charges and Fields,4,Coulomb's law
+12,Physics,Physics Part I & II,,1,Electric Charges and Fields,5,"Forces between multiple charges, superposition"
+12,Physics,Physics Part I & II,,1,Electric Charges and Fields,6,Electric field and electric field lines
+12,Physics,Physics Part I & II,,1,Electric Charges and Fields,7,"Electric dipole, dipole in a uniform field"
+12,Physics,Physics Part I & II,,1,Electric Charges and Fields,8,Continuous charge distribution
+12,Physics,Physics Part I & II,,1,Electric Charges and Fields,9,Electric flux
+12,Physics,Physics Part I & II,,1,Electric Charges and Fields,10,"Gauss's law and its applications (infinite wire, plane sheet, spherical shell)"
+12,Physics,Physics Part I & II,,2,Electrostatic Potential and Capacitance,1,Electrostatic potential and potential difference
+12,Physics,Physics Part I & II,,2,Electrostatic Potential and Capacitance,2,"Potential due to a point charge, a dipole and a system of charges"
+12,Physics,Physics Part I & II,,2,Electrostatic Potential and Capacitance,3,Equipotential surfaces
+12,Physics,Physics Part I & II,,2,Electrostatic Potential and Capacitance,4,Potential energy of a system of charges and in an external field
+12,Physics,Physics Part I & II,,2,Electrostatic Potential and Capacitance,5,Electrostatics of conductors
+12,Physics,Physics Part I & II,,2,Electrostatic Potential and Capacitance,6,Dielectrics and polarisation
+12,Physics,Physics Part I & II,,2,Electrostatic Potential and Capacitance,7,Capacitors and capacitance
+12,Physics,Physics Part I & II,,2,Electrostatic Potential and Capacitance,8,Parallel plate capacitor and effect of a dielectric
+12,Physics,Physics Part I & II,,2,Electrostatic Potential and Capacitance,9,Combination of capacitors in series and parallel
+12,Physics,Physics Part I & II,,2,Electrostatic Potential and Capacitance,10,Energy stored in a capacitor
+12,Physics,Physics Part I & II,,3,Current Electricity,1,Electric current
+12,Physics,Physics Part I & II,,3,Current Electricity,2,"Currents in conductors, drift velocity and mobility"
+12,Physics,Physics Part I & II,,3,Current Electricity,3,Ohm's law and its limitations
+12,Physics,Physics Part I & II,,3,Current Electricity,4,Resistivity of materials and its temperature dependence
+12,Physics,Physics Part I & II,,3,Current Electricity,5,Electrical energy and power
+12,Physics,Physics Part I & II,,3,Current Electricity,6,"Cells, emf and internal resistance"
+12,Physics,Physics Part I & II,,3,Current Electricity,7,Cells in series and parallel
+12,Physics,Physics Part I & II,,3,Current Electricity,8,Kirchhoff's rules
+12,Physics,Physics Part I & II,,3,Current Electricity,9,Wheatstone bridge
+12,Physics,Physics Part I & II,,4,Moving Charges and Magnetism,1,Magnetic force and Lorentz force
+12,Physics,Physics Part I & II,,4,Moving Charges and Magnetism,2,Motion of a charge in a magnetic field
+12,Physics,Physics Part I & II,,4,Moving Charges and Magnetism,3,Biot–Savart law
+12,Physics,Physics Part I & II,,4,Moving Charges and Magnetism,4,Magnetic field on the axis of a circular current loop
+12,Physics,Physics Part I & II,,4,Moving Charges and Magnetism,5,Ampère's circuital law
+12,Physics,Physics Part I & II,,4,Moving Charges and Magnetism,6,The solenoid
+12,Physics,Physics Part I & II,,4,Moving Charges and Magnetism,7,"Force between two parallel currents, the ampere"
+12,Physics,Physics Part I & II,,4,Moving Charges and Magnetism,8,"Torque on a current loop, magnetic dipole"
+12,Physics,Physics Part I & II,,4,Moving Charges and Magnetism,9,Moving coil galvanometer
+12,Physics,Physics Part I & II,,5,Magnetism and Matter,1,The bar magnet and magnetic field lines
+12,Physics,Physics Part I & II,,5,Magnetism and Matter,2,Bar magnet as an equivalent solenoid
+12,Physics,Physics Part I & II,,5,Magnetism and Matter,3,Dipole in a uniform magnetic field
+12,Physics,Physics Part I & II,,5,Magnetism and Matter,4,Magnetism and Gauss's law
+12,Physics,Physics Part I & II,,5,Magnetism and Matter,5,Magnetisation and magnetic intensity
+12,Physics,Physics Part I & II,,5,Magnetism and Matter,6,"Magnetic properties of materials — dia-, para- and ferromagnetism"
+12,Physics,Physics Part I & II,,6,Electromagnetic Induction,1,Experiments of Faraday and Henry
+12,Physics,Physics Part I & II,,6,Electromagnetic Induction,2,Magnetic flux
+12,Physics,Physics Part I & II,,6,Electromagnetic Induction,3,Faraday's law of induction
+12,Physics,Physics Part I & II,,6,Electromagnetic Induction,4,Lenz's law and conservation of energy
+12,Physics,Physics Part I & II,,6,Electromagnetic Induction,5,Motional emf
+12,Physics,Physics Part I & II,,6,Electromagnetic Induction,6,Inductance — mutual and self-inductance
+12,Physics,Physics Part I & II,,6,Electromagnetic Induction,7,AC generator
+12,Physics,Physics Part I & II,,7,Alternating Current,1,"AC voltage applied to a resistor, an inductor and a capacitor"
+12,Physics,Physics Part I & II,,7,Alternating Current,2,Representation of AC by phasors
+12,Physics,Physics Part I & II,,7,Alternating Current,3,AC voltage across a series LCR circuit
+12,Physics,Physics Part I & II,,7,Alternating Current,4,Resonance
+12,Physics,Physics Part I & II,,7,Alternating Current,5,"Power in an AC circuit, power factor"
+12,Physics,Physics Part I & II,,7,Alternating Current,6,Transformers
+12,Physics,Physics Part I & II,,8,Electromagnetic Waves,1,Displacement current
+12,Physics,Physics Part I & II,,8,Electromagnetic Waves,2,Electromagnetic waves — sources and nature
+12,Physics,Physics Part I & II,,8,Electromagnetic Waves,3,"Electromagnetic spectrum — radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma rays"
+12,Physics,Physics Part I & II,,9,Ray Optics and Optical Instruments,1,Reflection of light by spherical mirrors
+12,Physics,Physics Part I & II,,9,Ray Optics and Optical Instruments,2,Refraction
+12,Physics,Physics Part I & II,,9,Ray Optics and Optical Instruments,3,Total internal reflection and optical fibres
+12,Physics,Physics Part I & II,,9,Ray Optics and Optical Instruments,4,Refraction at spherical surfaces and by lenses
+12,Physics,Physics Part I & II,,9,Ray Optics and Optical Instruments,5,Lens maker's formula
+12,Physics,Physics Part I & II,,9,Ray Optics and Optical Instruments,6,"Power of a lens, combination of thin lenses"
+12,Physics,Physics Part I & II,,9,Ray Optics and Optical Instruments,7,Refraction through a prism
+12,Physics,Physics Part I & II,,9,Ray Optics and Optical Instruments,8,Optical instruments — microscope and telescope
+12,Physics,Physics Part I & II,,10,Wave Optics,1,Huygens' principle
+12,Physics,Physics Part I & II,,10,Wave Optics,2,Refraction and reflection of plane waves using Huygens' principle
+12,Physics,Physics Part I & II,,10,Wave Optics,3,Coherent and incoherent addition of waves
+12,Physics,Physics Part I & II,,10,Wave Optics,4,Interference — Young's double-slit experiment
+12,Physics,Physics Part I & II,,10,Wave Optics,5,Diffraction at a single slit
+12,Physics,Physics Part I & II,,10,Wave Optics,6,Polarisation
+12,Physics,Physics Part I & II,,11,Dual Nature of Radiation and Matter,1,Electron emission
+12,Physics,Physics Part I & II,,11,Dual Nature of Radiation and Matter,2,Photoelectric effect
+12,Physics,Physics Part I & II,,11,Dual Nature of Radiation and Matter,3,Experimental study of the photoelectric effect
+12,Physics,Physics Part I & II,,11,Dual Nature of Radiation and Matter,4,Why wave theory fails
+12,Physics,Physics Part I & II,,11,Dual Nature of Radiation and Matter,5,Einstein's photoelectric equation
+12,Physics,Physics Part I & II,,11,Dual Nature of Radiation and Matter,6,Particle nature of light — the photon
+12,Physics,Physics Part I & II,,11,Dual Nature of Radiation and Matter,7,Wave nature of matter — de Broglie wavelength
+12,Physics,Physics Part I & II,,12,Atoms,1,Alpha-particle scattering and Rutherford's nuclear model
+12,Physics,Physics Part I & II,,12,Atoms,2,Atomic spectra
+12,Physics,Physics Part I & II,,12,Atoms,3,Bohr model of the hydrogen atom
+12,Physics,Physics Part I & II,,12,Atoms,4,Line spectra of the hydrogen atom
+12,Physics,Physics Part I & II,,12,Atoms,5,de Broglie's explanation of Bohr's second postulate
+12,Physics,Physics Part I & II,,13,Nuclei,1,Atomic masses and composition of the nucleus
+12,Physics,Physics Part I & II,,13,Nuclei,2,Size of the nucleus
+12,Physics,Physics Part I & II,,13,Nuclei,3,Mass–energy equivalence and nuclear binding energy
+12,Physics,Physics Part I & II,,13,Nuclei,4,Nuclear force
+12,Physics,Physics Part I & II,,13,Nuclei,5,Nuclear energy — fission and fusion
+12,Physics,Physics Part I & II,,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",1,"Classification of metals, conductors and semiconductors"
+12,Physics,Physics Part I & II,,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",2,Intrinsic semiconductors
+12,Physics,Physics Part I & II,,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",3,Extrinsic semiconductors — n-type and p-type
+12,Physics,Physics Part I & II,,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",4,p-n junction formation
+12,Physics,Physics Part I & II,,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",5,Semiconductor diode — forward and reverse bias
+12,Physics,Physics Part I & II,,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",6,Diode as a rectifier
+12,Chemistry,Chemistry Part I & II,,1,Solutions,1,Types of solutions
+12,Chemistry,Chemistry Part I & II,,1,Solutions,2,"Expressing concentration — mass %, mole fraction, molarity, molality"
+12,Chemistry,Chemistry Part I & II,,1,Solutions,3,"Solubility of solids and gases, Henry's law"
+12,Chemistry,Chemistry Part I & II,,1,Solutions,4,"Vapour pressure of liquid solutions, Raoult's law"
+12,Chemistry,Chemistry Part I & II,,1,Solutions,5,"Ideal and non-ideal solutions, azeotropes"
+12,Chemistry,Chemistry Part I & II,,1,Solutions,6,"Colligative properties — lowering of vapour pressure, elevation of boiling point, depression of freezing point, osmotic pressure"
+12,Chemistry,Chemistry Part I & II,,1,Solutions,7,"Abnormal molar masses, van't Hoff factor"
+12,Chemistry,Chemistry Part I & II,,2,Electrochemistry,1,Electrochemical (galvanic) cells
+12,Chemistry,Chemistry Part I & II,,2,Electrochemistry,2,Electrode potential and the standard hydrogen electrode
+12,Chemistry,Chemistry Part I & II,,2,Electrochemistry,3,Nernst equation
+12,Chemistry,Chemistry Part I & II,,2,Electrochemistry,4,Gibbs energy and cell emf
+12,Chemistry,Chemistry Part I & II,,2,Electrochemistry,5,"Conductance of electrolytic solutions, molar conductivity"
+12,Chemistry,Chemistry Part I & II,,2,Electrochemistry,6,Kohlrausch's law
+12,Chemistry,Chemistry Part I & II,,2,Electrochemistry,7,"Electrolytic cells and electrolysis, products of electrolysis"
+12,Chemistry,Chemistry Part I & II,,2,Electrochemistry,8,Batteries — primary and secondary
+12,Chemistry,Chemistry Part I & II,,2,Electrochemistry,9,Fuel cells
+12,Chemistry,Chemistry Part I & II,,2,Electrochemistry,10,Corrosion
+12,Chemistry,Chemistry Part I & II,,3,Chemical Kinetics,1,Rate of a chemical reaction
+12,Chemistry,Chemistry Part I & II,,3,Chemical Kinetics,2,Factors influencing rate
+12,Chemistry,Chemistry Part I & II,,3,Chemical Kinetics,3,Rate law and rate constant
+12,Chemistry,Chemistry Part I & II,,3,Chemical Kinetics,4,Order and molecularity
+12,Chemistry,Chemistry Part I & II,,3,Chemical Kinetics,5,Integrated rate equations — zero and first order
+12,Chemistry,Chemistry Part I & II,,3,Chemical Kinetics,6,Half-life
+12,Chemistry,Chemistry Part I & II,,3,Chemical Kinetics,7,Pseudo first-order reactions
+12,Chemistry,Chemistry Part I & II,,3,Chemical Kinetics,8,"Temperature dependence, Arrhenius equation"
+12,Chemistry,Chemistry Part I & II,,3,Chemical Kinetics,9,Collision theory
+12,Chemistry,Chemistry Part I & II,,4,The d- and f-Block Elements,1,Position in the periodic table
+12,Chemistry,Chemistry Part I & II,,4,The d- and f-Block Elements,2,Electronic configurations
+12,Chemistry,Chemistry Part I & II,,4,The d- and f-Block Elements,3,"General properties of transition elements — atomic size, ionisation enthalpy, oxidation states, magnetic behaviour, coloured ions, catalytic activity, interstitial compounds, alloys"
+12,Chemistry,Chemistry Part I & II,,4,The d- and f-Block Elements,4,Important compounds — potassium dichromate and potassium permanganate
+12,Chemistry,Chemistry Part I & II,,4,The d- and f-Block Elements,5,Lanthanoids and lanthanoid contraction
+12,Chemistry,Chemistry Part I & II,,4,The d- and f-Block Elements,6,Actinoids
+12,Chemistry,Chemistry Part I & II,,4,The d- and f-Block Elements,7,Applications of d- and f-block elements
+12,Chemistry,Chemistry Part I & II,,5,Coordination Compounds,1,Werner's theory
+12,Chemistry,Chemistry Part I & II,,5,Coordination Compounds,2,"Key terms — ligand, coordination number, coordination sphere, oxidation number"
+12,Chemistry,Chemistry Part I & II,,5,Coordination Compounds,3,Nomenclature (IUPAC)
+12,Chemistry,Chemistry Part I & II,,5,Coordination Compounds,4,Isomerism — structural and stereoisomerism
+12,Chemistry,Chemistry Part I & II,,5,Coordination Compounds,5,Valence bond theory
+12,Chemistry,Chemistry Part I & II,,5,Coordination Compounds,6,Crystal field theory
+12,Chemistry,Chemistry Part I & II,,5,Coordination Compounds,7,Bonding in metal carbonyls
+12,Chemistry,Chemistry Part I & II,,5,Coordination Compounds,8,Importance and applications
+12,Chemistry,Chemistry Part I & II,,6,Haloalkanes and Haloarenes,1,Classification and nomenclature
+12,Chemistry,Chemistry Part I & II,,6,Haloalkanes and Haloarenes,2,Nature of the C–X bond
+12,Chemistry,Chemistry Part I & II,,6,Haloalkanes and Haloarenes,3,Methods of preparation
+12,Chemistry,Chemistry Part I & II,,6,Haloalkanes and Haloarenes,4,Physical properties
+12,Chemistry,Chemistry Part I & II,,6,Haloalkanes and Haloarenes,5,Nucleophilic substitution — SN1 and SN2 mechanisms
+12,Chemistry,Chemistry Part I & II,,6,Haloalkanes and Haloarenes,6,Stereochemistry and optical activity
+12,Chemistry,Chemistry Part I & II,,6,Haloalkanes and Haloarenes,7,Elimination reactions
+12,Chemistry,Chemistry Part I & II,,6,Haloalkanes and Haloarenes,8,Reactions of haloarenes
+12,Chemistry,Chemistry Part I & II,,6,Haloalkanes and Haloarenes,9,Polyhalogen compounds — uses and environmental effects
+12,Chemistry,Chemistry Part I & II,,7,"Alcohols, Phenols and Ethers",1,Classification and nomenclature
+12,Chemistry,Chemistry Part I & II,,7,"Alcohols, Phenols and Ethers",2,Structures of functional groups
+12,Chemistry,Chemistry Part I & II,,7,"Alcohols, Phenols and Ethers",3,Preparation of alcohols and phenols
+12,Chemistry,Chemistry Part I & II,,7,"Alcohols, Phenols and Ethers",4,Physical properties
+12,Chemistry,Chemistry Part I & II,,7,"Alcohols, Phenols and Ethers",5,"Chemical reactions — acidity, esterification, dehydration, oxidation"
+12,Chemistry,Chemistry Part I & II,,7,"Alcohols, Phenols and Ethers",6,Reactions of phenols — electrophilic substitution
+12,Chemistry,Chemistry Part I & II,,7,"Alcohols, Phenols and Ethers",7,Commercially important alcohols — methanol and ethanol
+12,Chemistry,Chemistry Part I & II,,7,"Alcohols, Phenols and Ethers",8,"Ethers — preparation, properties and reactions"
+12,Chemistry,Chemistry Part I & II,,8,"Aldehydes, Ketones and Carboxylic Acids",1,Nomenclature and structure of the carbonyl group
+12,Chemistry,Chemistry Part I & II,,8,"Aldehydes, Ketones and Carboxylic Acids",2,Preparation of aldehydes and ketones
+12,Chemistry,Chemistry Part I & II,,8,"Aldehydes, Ketones and Carboxylic Acids",3,Physical properties
+12,Chemistry,Chemistry Part I & II,,8,"Aldehydes, Ketones and Carboxylic Acids",4,Nucleophilic addition reactions
+12,Chemistry,Chemistry Part I & II,,8,"Aldehydes, Ketones and Carboxylic Acids",5,"Oxidation, reduction, aldol condensation, Cannizzaro reaction"
+12,Chemistry,Chemistry Part I & II,,8,"Aldehydes, Ketones and Carboxylic Acids",6,Uses of aldehydes and ketones
+12,Chemistry,Chemistry Part I & II,,8,"Aldehydes, Ketones and Carboxylic Acids",7,Carboxylic acids — preparation and physical properties
+12,Chemistry,Chemistry Part I & II,,8,"Aldehydes, Ketones and Carboxylic Acids",8,Acidity and chemical reactions of carboxylic acids
+12,Chemistry,Chemistry Part I & II,,8,"Aldehydes, Ketones and Carboxylic Acids",9,Uses of carboxylic acids
+12,Chemistry,Chemistry Part I & II,,9,Amines,1,Structure and classification
+12,Chemistry,Chemistry Part I & II,,9,Amines,2,Nomenclature
+12,Chemistry,Chemistry Part I & II,,9,Amines,3,Preparation of amines
+12,Chemistry,Chemistry Part I & II,,9,Amines,4,Physical properties
+12,Chemistry,Chemistry Part I & II,,9,Amines,5,"Chemical reactions — basicity, alkylation, acylation, carbylamine reaction"
+12,Chemistry,Chemistry Part I & II,,9,Amines,6,"Diazonium salts — preparation, properties and importance in synthesis"
+12,Chemistry,Chemistry Part I & II,,10,Biomolecules,1,"Carbohydrates — monosaccharides (glucose, fructose), disaccharides, polysaccharides"
+12,Chemistry,Chemistry Part I & II,,10,Biomolecules,2,"Proteins — amino acids, peptide bond, structure, denaturation"
+12,Chemistry,Chemistry Part I & II,,10,Biomolecules,3,Enzymes
+12,Chemistry,Chemistry Part I & II,,10,Biomolecules,4,Vitamins
+12,Chemistry,Chemistry Part I & II,,10,Biomolecules,5,Nucleic acids — DNA and RNA
+12,Chemistry,Chemistry Part I & II,,10,Biomolecules,6,Hormones
+12,Biology,Biology,,1,Sexual Reproduction in Flowering Plants,1,Flower — a fascinating organ of angiosperms
+12,Biology,Biology,,1,Sexual Reproduction in Flowering Plants,2,"Stamen, microsporangium and pollen grain"
+12,Biology,Biology,,1,Sexual Reproduction in Flowering Plants,3,"Pistil, megasporangium (ovule) and embryo sac"
+12,Biology,Biology,,1,Sexual Reproduction in Flowering Plants,4,"Pollination — types, agents, outbreeding devices, pollen–pistil interaction"
+12,Biology,Biology,,1,Sexual Reproduction in Flowering Plants,5,Artificial hybridisation
+12,Biology,Biology,,1,Sexual Reproduction in Flowering Plants,6,Double fertilisation
+12,Biology,Biology,,1,Sexual Reproduction in Flowering Plants,7,"Post-fertilisation events — endosperm, embryo, seed and fruit"
+12,Biology,Biology,,1,Sexual Reproduction in Flowering Plants,8,Apomixis and polyembryony
+12,Biology,Biology,,2,Human Reproduction,1,Male reproductive system
+12,Biology,Biology,,2,Human Reproduction,2,Female reproductive system
+12,Biology,Biology,,2,Human Reproduction,3,Gametogenesis — spermatogenesis and oogenesis
+12,Biology,Biology,,2,Human Reproduction,4,Menstrual cycle
+12,Biology,Biology,,2,Human Reproduction,5,Fertilisation and implantation
+12,Biology,Biology,,2,Human Reproduction,6,Pregnancy and embryonic development
+12,Biology,Biology,,2,Human Reproduction,7,Parturition and lactation
+12,Biology,Biology,,3,Reproductive Health,1,Reproductive health — problems and strategies
+12,Biology,Biology,,3,Reproductive Health,2,Population stabilisation and birth control
+12,Biology,Biology,,3,Reproductive Health,3,Contraceptive methods
+12,Biology,Biology,,3,Reproductive Health,4,Medical termination of pregnancy (MTP)
+12,Biology,Biology,,3,Reproductive Health,5,Sexually transmitted infections
+12,Biology,Biology,,3,Reproductive Health,6,"Infertility and assisted reproductive technologies (IVF, ZIFT, GIFT)"
+12,Biology,Biology,,4,Principles of Inheritance and Variation,1,Mendel's laws of inheritance
+12,Biology,Biology,,4,Principles of Inheritance and Variation,2,Monohybrid and dihybrid crosses
+12,Biology,Biology,,4,Principles of Inheritance and Variation,3,"Incomplete dominance, co-dominance and multiple alleles (ABO blood groups)"
+12,Biology,Biology,,4,Principles of Inheritance and Variation,4,Chromosomal theory of inheritance
+12,Biology,Biology,,4,Principles of Inheritance and Variation,5,Linkage and recombination
+12,Biology,Biology,,4,Principles of Inheritance and Variation,6,Polygenic inheritance and pleiotropy
+12,Biology,Biology,,4,Principles of Inheritance and Variation,7,Sex determination
+12,Biology,Biology,,4,Principles of Inheritance and Variation,8,Mutation
+12,Biology,Biology,,4,Principles of Inheritance and Variation,9,Pedigree analysis
+12,Biology,Biology,,4,Principles of Inheritance and Variation,10,Mendelian and chromosomal disorders
+12,Biology,Biology,,5,Molecular Basis of Inheritance,1,"Structure of DNA, packaging of the DNA helix"
+12,Biology,Biology,,5,Molecular Basis of Inheritance,2,Search for the genetic material
+12,Biology,Biology,,5,Molecular Basis of Inheritance,3,RNA world
+12,Biology,Biology,,5,Molecular Basis of Inheritance,4,DNA replication
+12,Biology,Biology,,5,Molecular Basis of Inheritance,5,Transcription
+12,Biology,Biology,,5,Molecular Basis of Inheritance,6,Genetic code
+12,Biology,Biology,,5,Molecular Basis of Inheritance,7,Translation
+12,Biology,Biology,,5,Molecular Basis of Inheritance,8,Regulation of gene expression — the lac operon
+12,Biology,Biology,,5,Molecular Basis of Inheritance,9,Human Genome Project
+12,Biology,Biology,,5,Molecular Basis of Inheritance,10,DNA fingerprinting
+12,Biology,Biology,,6,Evolution,1,Origin of life
+12,Biology,Biology,,6,Evolution,2,Evolution of life forms — a theory
+12,Biology,Biology,,6,Evolution,3,Evidence for evolution
+12,Biology,Biology,,6,Evolution,4,Adaptive radiation
+12,Biology,Biology,,6,Evolution,5,Biological evolution and natural selection
+12,Biology,Biology,,6,Evolution,6,Mechanism of evolution
+12,Biology,Biology,,6,Evolution,7,Hardy–Weinberg principle
+12,Biology,Biology,,6,Evolution,8,Brief account of evolution
+12,Biology,Biology,,6,Evolution,9,Origin and evolution of humans
+12,Biology,Biology,,7,Human Health and Disease,1,"Common diseases in humans — typhoid, pneumonia, common cold, malaria, amoebiasis, ascariasis, ringworm"
+12,Biology,Biology,,7,Human Health and Disease,2,"Immunity — innate and acquired, active and passive"
+12,Biology,Biology,,7,Human Health and Disease,3,Vaccination and immunisation
+12,Biology,Biology,,7,Human Health and Disease,4,Allergies and autoimmunity
+12,Biology,Biology,,7,Human Health and Disease,5,Immune system in the body
+12,Biology,Biology,,7,Human Health and Disease,6,AIDS
+12,Biology,Biology,,7,Human Health and Disease,7,Cancer
+12,Biology,Biology,,7,Human Health and Disease,8,Drugs and alcohol abuse
+12,Biology,Biology,,8,Microbes in Human Welfare,1,Microbes in household products
+12,Biology,Biology,,8,Microbes in Human Welfare,2,Microbes in industrial products
+12,Biology,Biology,,8,Microbes in Human Welfare,3,Microbes in sewage treatment
+12,Biology,Biology,,8,Microbes in Human Welfare,4,Microbes in biogas production
+12,Biology,Biology,,8,Microbes in Human Welfare,5,Microbes as biocontrol agents
+12,Biology,Biology,,8,Microbes in Human Welfare,6,Microbes as biofertilisers
+12,Biology,Biology,,9,Biotechnology: Principles and Processes,1,Principles of biotechnology
+12,Biology,Biology,,9,Biotechnology: Principles and Processes,2,"Tools of recombinant DNA technology — restriction enzymes, cloning vectors, competent host"
+12,Biology,Biology,,9,Biotechnology: Principles and Processes,3,"Processes — isolating DNA, cutting at specific locations, PCR amplification, inserting recombinant DNA, obtaining the foreign gene product"
+12,Biology,Biology,,9,Biotechnology: Principles and Processes,4,Bioreactors
+12,Biology,Biology,,9,Biotechnology: Principles and Processes,5,Downstream processing
+12,Biology,Biology,,10,Biotechnology and its Applications,1,"Applications in agriculture — Bt crops, pest-resistant plants, RNA interference"
+12,Biology,Biology,,10,Biotechnology and its Applications,2,"Applications in medicine — genetically engineered insulin, gene therapy, molecular diagnosis"
+12,Biology,Biology,,10,Biotechnology and its Applications,3,Transgenic animals
+12,Biology,Biology,,10,Biotechnology and its Applications,4,Ethical issues and biopiracy
+12,Biology,Biology,,11,Organisms and Populations,1,Population attributes
+12,Biology,Biology,,11,Organisms and Populations,2,Population growth — exponential and logistic
+12,Biology,Biology,,11,Organisms and Populations,3,Life history variation
+12,Biology,Biology,,11,Organisms and Populations,4,"Population interactions — predation, competition, parasitism, commensalism, mutualism"
+12,Biology,Biology,,12,Ecosystem,1,Ecosystem — structure and function
+12,Biology,Biology,,12,Ecosystem,2,Productivity
+12,Biology,Biology,,12,Ecosystem,3,Decomposition
+12,Biology,Biology,,12,Ecosystem,4,Energy flow
+12,Biology,Biology,,12,Ecosystem,5,Ecological pyramids
+12,Biology,Biology,,13,Biodiversity and Conservation,1,Biodiversity and its levels
+12,Biology,Biology,,13,Biodiversity and Conservation,2,Patterns of biodiversity
+12,Biology,Biology,,13,Biodiversity and Conservation,3,Importance of species diversity to the ecosystem
+12,Biology,Biology,,13,Biodiversity and Conservation,4,Loss of biodiversity and its causes
+12,Biology,Biology,,13,Biodiversity and Conservation,5,"Biodiversity conservation — in situ (hotspots, sacred groves) and ex situ"
+12,Maths,Mathematics Part I & II,,1,Relations and Functions,1,"Types of relations — empty, universal, reflexive, symmetric, transitive, equivalence"
+12,Maths,Mathematics Part I & II,,1,Relations and Functions,2,"Types of functions — one-one, onto, bijective"
+12,Maths,Mathematics Part I & II,,2,Inverse Trigonometric Functions,1,Basic concepts
+12,Maths,Mathematics Part I & II,,2,Inverse Trigonometric Functions,2,Domain and range of inverse trigonometric functions
+12,Maths,Mathematics Part I & II,,2,Inverse Trigonometric Functions,3,Principal value branches
+12,Maths,Mathematics Part I & II,,2,Inverse Trigonometric Functions,4,Graphs of inverse trigonometric functions
+12,Maths,Mathematics Part I & II,,3,Matrices,1,Matrix — order and types
+12,Maths,Mathematics Part I & II,,3,Matrices,2,Equality of matrices
+12,Maths,Mathematics Part I & II,,3,Matrices,3,"Operations — addition, scalar multiplication, multiplication"
+12,Maths,Mathematics Part I & II,,3,Matrices,4,Transpose of a matrix
+12,Maths,Mathematics Part I & II,,3,Matrices,5,Symmetric and skew-symmetric matrices
+12,Maths,Mathematics Part I & II,,3,Matrices,6,Invertible matrices
+12,Maths,Mathematics Part I & II,,4,Determinants,1,Determinant of a square matrix (up to order 3)
+12,Maths,Mathematics Part I & II,,4,Determinants,2,Area of a triangle
+12,Maths,Mathematics Part I & II,,4,Determinants,3,Minors and cofactors
+12,Maths,Mathematics Part I & II,,4,Determinants,4,Adjoint and inverse of a matrix
+12,Maths,Mathematics Part I & II,,4,Determinants,5,Applications — solving a system of linear equations
+12,Maths,Mathematics Part I & II,,5,Continuity and Differentiability,1,Continuity
+12,Maths,Mathematics Part I & II,,5,Continuity and Differentiability,2,Algebra of continuous functions
+12,Maths,Mathematics Part I & II,,5,Continuity and Differentiability,3,Differentiability
+12,Maths,Mathematics Part I & II,,5,Continuity and Differentiability,4,Derivatives of composite functions (chain rule)
+12,Maths,Mathematics Part I & II,,5,Continuity and Differentiability,5,Derivatives of implicit functions
+12,Maths,Mathematics Part I & II,,5,Continuity and Differentiability,6,Derivatives of inverse trigonometric functions
+12,Maths,Mathematics Part I & II,,5,Continuity and Differentiability,7,Exponential and logarithmic functions
+12,Maths,Mathematics Part I & II,,5,Continuity and Differentiability,8,Logarithmic differentiation
+12,Maths,Mathematics Part I & II,,5,Continuity and Differentiability,9,Derivatives of functions in parametric form
+12,Maths,Mathematics Part I & II,,5,Continuity and Differentiability,10,Second-order derivatives
+12,Maths,Mathematics Part I & II,,6,Application of Derivatives,1,Rate of change of quantities
+12,Maths,Mathematics Part I & II,,6,Application of Derivatives,2,Increasing and decreasing functions
+12,Maths,Mathematics Part I & II,,6,Application of Derivatives,3,Maxima and minima — first and second derivative tests
+12,Maths,Mathematics Part I & II,,6,Application of Derivatives,4,Absolute maximum and minimum values
+12,Maths,Mathematics Part I & II,,7,Integrals,1,Integration as the inverse of differentiation
+12,Maths,Mathematics Part I & II,,7,Integrals,2,Integration by substitution
+12,Maths,Mathematics Part I & II,,7,Integrals,3,Integration using partial fractions
+12,Maths,Mathematics Part I & II,,7,Integrals,4,Integration by parts
+12,Maths,Mathematics Part I & II,,7,Integrals,5,Integrals of some particular functions
+12,Maths,Mathematics Part I & II,,7,Integrals,6,Definite integral
+12,Maths,Mathematics Part I & II,,7,Integrals,7,Fundamental theorem of calculus
+12,Maths,Mathematics Part I & II,,7,Integrals,8,Evaluating definite integrals by substitution
+12,Maths,Mathematics Part I & II,,7,Integrals,9,Properties of definite integrals
+12,Maths,Mathematics Part I & II,,8,Application of Integrals,1,"Area under simple curves — lines, circles, parabolas, ellipses"
+12,Maths,Mathematics Part I & II,,9,Differential Equations,1,Order and degree of a differential equation
+12,Maths,Mathematics Part I & II,,9,Differential Equations,2,General and particular solutions
+12,Maths,Mathematics Part I & II,,9,Differential Equations,3,Variable separable method
+12,Maths,Mathematics Part I & II,,9,Differential Equations,4,Homogeneous differential equations
+12,Maths,Mathematics Part I & II,,9,Differential Equations,5,Linear differential equations
+12,Maths,Mathematics Part I & II,,10,Vector Algebra,1,Basic concepts
+12,Maths,Mathematics Part I & II,,10,Vector Algebra,2,Types of vectors
+12,Maths,Mathematics Part I & II,,10,Vector Algebra,3,Addition of vectors
+12,Maths,Mathematics Part I & II,,10,Vector Algebra,4,Multiplication of a vector by a scalar
+12,Maths,Mathematics Part I & II,,10,Vector Algebra,5,"Components of a vector, position vector, section formula"
+12,Maths,Mathematics Part I & II,,10,Vector Algebra,6,Scalar (dot) product
+12,Maths,Mathematics Part I & II,,10,Vector Algebra,7,Vector (cross) product
+12,Maths,Mathematics Part I & II,,11,Three Dimensional Geometry,1,Direction cosines and direction ratios of a line
+12,Maths,Mathematics Part I & II,,11,Three Dimensional Geometry,2,Equation of a line in space
+12,Maths,Mathematics Part I & II,,11,Three Dimensional Geometry,3,Angle between two lines
+12,Maths,Mathematics Part I & II,,11,Three Dimensional Geometry,4,Shortest distance between two lines
+12,Maths,Mathematics Part I & II,,12,Linear Programming,1,Linear programming problem and its mathematical formulation
+12,Maths,Mathematics Part I & II,,12,Linear Programming,2,Graphical method of solving LPPs
+12,Maths,Mathematics Part I & II,,12,Linear Programming,3,Feasible and infeasible regions
+12,Maths,Mathematics Part I & II,,12,Linear Programming,4,Optimal solution — corner point method
+12,Maths,Mathematics Part I & II,,13,Probability,1,Conditional probability
+12,Maths,Mathematics Part I & II,,13,Probability,2,Multiplication theorem on probability
+12,Maths,Mathematics Part I & II,,13,Probability,3,Independent events
+12,Maths,Mathematics Part I & II,,13,Probability,4,Bayes' theorem
+12,Maths,Mathematics Part I & II,,13,Probability,5,Random variables and their probability distributions
+12,Maths,Mathematics Part I & II,,13,Probability,6,Mean of a random variable
+11,Physics,Physics Part I & II,,1,Units and Measurement,1,Need for measurement
+11,Physics,Physics Part I & II,,1,Units and Measurement,2,The international system of units (SI)
+11,Physics,Physics Part I & II,,1,Units and Measurement,3,Significant figures
+11,Physics,Physics Part I & II,,1,Units and Measurement,4,Dimensions of physical quantities
+11,Physics,Physics Part I & II,,1,Units and Measurement,5,Dimensional formulae and dimensional equations
+11,Physics,Physics Part I & II,,1,Units and Measurement,6,Dimensional analysis and its applications
+11,Physics,Physics Part I & II,,2,Motion in a Straight Line,1,Instantaneous velocity and speed
+11,Physics,Physics Part I & II,,2,Motion in a Straight Line,2,Acceleration
+11,Physics,Physics Part I & II,,2,Motion in a Straight Line,3,Kinematic equations for uniformly accelerated motion
+11,Physics,Physics Part I & II,,2,Motion in a Straight Line,4,Position–time and velocity–time graphs
+11,Physics,Physics Part I & II,,2,Motion in a Straight Line,5,Relative velocity
+11,Physics,Physics Part I & II,,3,Motion in a Plane,1,Scalars and vectors
+11,Physics,Physics Part I & II,,3,Motion in a Plane,2,Multiplication of vectors by real numbers
+11,Physics,Physics Part I & II,,3,Motion in a Plane,3,Addition and subtraction of vectors — graphical method
+11,Physics,Physics Part I & II,,3,Motion in a Plane,4,Resolution of vectors
+11,Physics,Physics Part I & II,,3,Motion in a Plane,5,Vector addition — analytical method
+11,Physics,Physics Part I & II,,3,Motion in a Plane,6,Motion in a plane
+11,Physics,Physics Part I & II,,3,Motion in a Plane,7,Motion in a plane with constant acceleration
+11,Physics,Physics Part I & II,,3,Motion in a Plane,8,Projectile motion
+11,Physics,Physics Part I & II,,3,Motion in a Plane,9,Uniform circular motion
+11,Physics,Physics Part I & II,,4,Laws of Motion,1,Aristotle's fallacy
+11,Physics,Physics Part I & II,,4,Laws of Motion,2,The law of inertia
+11,Physics,Physics Part I & II,,4,Laws of Motion,3,Newton's first law of motion
+11,Physics,Physics Part I & II,,4,Laws of Motion,4,"Newton's second law, momentum"
+11,Physics,Physics Part I & II,,4,Laws of Motion,5,Newton's third law
+11,Physics,Physics Part I & II,,4,Laws of Motion,6,Impulse
+11,Physics,Physics Part I & II,,4,Laws of Motion,7,Conservation of momentum
+11,Physics,Physics Part I & II,,4,Laws of Motion,8,Equilibrium of a particle
+11,Physics,Physics Part I & II,,4,Laws of Motion,9,"Common forces in mechanics, friction"
+11,Physics,Physics Part I & II,,4,Laws of Motion,10,"Circular motion, banking of roads"
+11,Physics,Physics Part I & II,,4,Laws of Motion,11,Solving problems in mechanics
+11,Physics,Physics Part I & II,,5,"Work, Energy and Power",1,Scalar product
+11,Physics,Physics Part I & II,,5,"Work, Energy and Power",2,Work–energy theorem
+11,Physics,Physics Part I & II,,5,"Work, Energy and Power",3,Work done by a constant and a variable force
+11,Physics,Physics Part I & II,,5,"Work, Energy and Power",4,Kinetic energy
+11,Physics,Physics Part I & II,,5,"Work, Energy and Power",5,Potential energy and the potential energy of a spring
+11,Physics,Physics Part I & II,,5,"Work, Energy and Power",6,Conservation of mechanical energy
+11,Physics,Physics Part I & II,,5,"Work, Energy and Power",7,Power
+11,Physics,Physics Part I & II,,5,"Work, Energy and Power",8,Collisions — elastic and inelastic
+11,Physics,Physics Part I & II,,6,System of Particles and Rotational Motion,1,Rigid body motion
+11,Physics,Physics Part I & II,,6,System of Particles and Rotational Motion,2,Centre of mass
+11,Physics,Physics Part I & II,,6,System of Particles and Rotational Motion,3,Motion of the centre of mass
+11,Physics,Physics Part I & II,,6,System of Particles and Rotational Motion,4,Linear momentum of a system of particles
+11,Physics,Physics Part I & II,,6,System of Particles and Rotational Motion,5,Vector product
+11,Physics,Physics Part I & II,,6,System of Particles and Rotational Motion,6,Angular velocity and angular acceleration
+11,Physics,Physics Part I & II,,6,System of Particles and Rotational Motion,7,Torque and angular momentum
+11,Physics,Physics Part I & II,,6,System of Particles and Rotational Motion,8,Equilibrium of a rigid body
+11,Physics,Physics Part I & II,,6,System of Particles and Rotational Motion,9,Moment of inertia
+11,Physics,Physics Part I & II,,6,System of Particles and Rotational Motion,10,Kinematics and dynamics of rotation about a fixed axis
+11,Physics,Physics Part I & II,,6,System of Particles and Rotational Motion,11,Conservation of angular momentum
+11,Physics,Physics Part I & II,,7,Gravitation,1,Kepler's laws
+11,Physics,Physics Part I & II,,7,Gravitation,2,Universal law of gravitation
+11,Physics,Physics Part I & II,,7,Gravitation,3,The gravitational constant
+11,Physics,Physics Part I & II,,7,Gravitation,4,Acceleration due to gravity and its variation with height and depth
+11,Physics,Physics Part I & II,,7,Gravitation,5,Gravitational potential energy
+11,Physics,Physics Part I & II,,7,Gravitation,6,Escape speed
+11,Physics,Physics Part I & II,,7,Gravitation,7,Earth satellites
+11,Physics,Physics Part I & II,,7,Gravitation,8,Energy of an orbiting satellite
+11,Physics,Physics Part I & II,,8,Mechanical Properties of Solids,1,Stress and strain
+11,Physics,Physics Part I & II,,8,Mechanical Properties of Solids,2,Hooke's law
+11,Physics,Physics Part I & II,,8,Mechanical Properties of Solids,3,Stress–strain curve
+11,Physics,Physics Part I & II,,8,Mechanical Properties of Solids,4,"Elastic moduli — Young's modulus, shear modulus, bulk modulus"
+11,Physics,Physics Part I & II,,8,Mechanical Properties of Solids,5,Applications of elastic behaviour of materials
+11,Physics,Physics Part I & II,,9,Mechanical Properties of Fluids,1,Pressure and Pascal's law
+11,Physics,Physics Part I & II,,9,Mechanical Properties of Fluids,2,Variation of pressure with depth
+11,Physics,Physics Part I & II,,9,Mechanical Properties of Fluids,3,Atmospheric and gauge pressure
+11,Physics,Physics Part I & II,,9,Mechanical Properties of Fluids,4,Hydraulic machines
+11,Physics,Physics Part I & II,,9,Mechanical Properties of Fluids,5,Streamline flow
+11,Physics,Physics Part I & II,,9,Mechanical Properties of Fluids,6,Bernoulli's principle
+11,Physics,Physics Part I & II,,9,Mechanical Properties of Fluids,7,Viscosity and Stokes' law
+11,Physics,Physics Part I & II,,9,Mechanical Properties of Fluids,8,"Surface tension, angle of contact, capillary rise"
+11,Physics,Physics Part I & II,,10,Thermal Properties of Matter,1,Temperature and heat
+11,Physics,Physics Part I & II,,10,Thermal Properties of Matter,2,Measurement of temperature
+11,Physics,Physics Part I & II,,10,Thermal Properties of Matter,3,Ideal gas equation and absolute temperature
+11,Physics,Physics Part I & II,,10,Thermal Properties of Matter,4,Thermal expansion
+11,Physics,Physics Part I & II,,10,Thermal Properties of Matter,5,Specific heat capacity
+11,Physics,Physics Part I & II,,10,Thermal Properties of Matter,6,Calorimetry
+11,Physics,Physics Part I & II,,10,Thermal Properties of Matter,7,Change of state and latent heat
+11,Physics,Physics Part I & II,,10,Thermal Properties of Matter,8,"Heat transfer — conduction, convection, radiation"
+11,Physics,Physics Part I & II,,10,Thermal Properties of Matter,9,Newton's law of cooling
+11,Physics,Physics Part I & II,,11,Thermodynamics,1,Thermal equilibrium
+11,Physics,Physics Part I & II,,11,Thermodynamics,2,Zeroth law of thermodynamics
+11,Physics,Physics Part I & II,,11,Thermodynamics,3,"Heat, internal energy and work"
+11,Physics,Physics Part I & II,,11,Thermodynamics,4,First law of thermodynamics
+11,Physics,Physics Part I & II,,11,Thermodynamics,5,Specific heat capacity
+11,Physics,Physics Part I & II,,11,Thermodynamics,6,Thermodynamic state variables and equation of state
+11,Physics,Physics Part I & II,,11,Thermodynamics,7,"Thermodynamic processes — isothermal, adiabatic, isochoric, isobaric"
+11,Physics,Physics Part I & II,,11,Thermodynamics,8,Second law of thermodynamics
+11,Physics,Physics Part I & II,,11,Thermodynamics,9,Reversible and irreversible processes
+11,Physics,Physics Part I & II,,11,Thermodynamics,10,Carnot engine
+11,Physics,Physics Part I & II,,12,Kinetic Theory,1,Molecular nature of matter
+11,Physics,Physics Part I & II,,12,Kinetic Theory,2,Behaviour of gases
+11,Physics,Physics Part I & II,,12,Kinetic Theory,3,Kinetic theory of an ideal gas and pressure
+11,Physics,Physics Part I & II,,12,Kinetic Theory,4,Kinetic interpretation of temperature
+11,Physics,Physics Part I & II,,12,Kinetic Theory,5,Law of equipartition of energy
+11,Physics,Physics Part I & II,,12,Kinetic Theory,6,Specific heat capacity of gases
+11,Physics,Physics Part I & II,,12,Kinetic Theory,7,Mean free path
+11,Physics,Physics Part I & II,,13,Oscillations,1,Periodic and oscillatory motion
+11,Physics,Physics Part I & II,,13,Oscillations,2,Simple harmonic motion (SHM)
+11,Physics,Physics Part I & II,,13,Oscillations,3,SHM and uniform circular motion
+11,Physics,Physics Part I & II,,13,Oscillations,4,Velocity and acceleration in SHM
+11,Physics,Physics Part I & II,,13,Oscillations,5,Force law for SHM
+11,Physics,Physics Part I & II,,13,Oscillations,6,Energy in SHM
+11,Physics,Physics Part I & II,,13,Oscillations,7,The simple pendulum
+11,Physics,Physics Part I & II,,14,Waves,1,Transverse and longitudinal waves
+11,Physics,Physics Part I & II,,14,Waves,2,Displacement relation in a progressive wave
+11,Physics,Physics Part I & II,,14,Waves,3,Speed of a travelling wave
+11,Physics,Physics Part I & II,,14,Waves,4,Principle of superposition of waves
+11,Physics,Physics Part I & II,,14,Waves,5,Reflection of waves
+11,Physics,Physics Part I & II,,14,Waves,6,Standing waves and normal modes
+11,Physics,Physics Part I & II,,14,Waves,7,Beats
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,1,Importance of chemistry
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,2,Nature of matter
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,3,Properties of matter and their measurement
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,4,Uncertainty in measurement
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,5,Laws of chemical combination
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,6,Dalton's atomic theory
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,7,Atomic and molecular masses
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,8,Mole concept and molar mass
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,9,"Percentage composition, empirical and molecular formulae"
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,10,Stoichiometry and stoichiometric calculations
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,11,Limiting reagent
+11,Chemistry,Chemistry Part I & II,,1,Some Basic Concepts of Chemistry,12,Concentration of solutions
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,1,Discovery of sub-atomic particles
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,2,Atomic models — Thomson and Rutherford
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,3,"Atomic number, isotopes and isobars"
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,4,Wave nature of electromagnetic radiation
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,5,Particle nature — photoelectric effect
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,6,Bohr's model for the hydrogen atom
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,7,Line spectrum of hydrogen
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,8,"Dual behaviour of matter, de Broglie"
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,9,Heisenberg's uncertainty principle
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,10,Quantum mechanical model of the atom
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,11,"Orbitals and quantum numbers, shapes of orbitals"
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,12,"Aufbau principle, Pauli exclusion principle, Hund's rule"
+11,Chemistry,Chemistry Part I & II,,2,Structure of Atom,13,Electronic configuration of atoms
+11,Chemistry,Chemistry Part I & II,,3,Classification of Elements and Periodicity in Properties,1,Why classify elements
+11,Chemistry,Chemistry Part I & II,,3,Classification of Elements and Periodicity in Properties,2,Genesis of periodic classification
+11,Chemistry,Chemistry Part I & II,,3,Classification of Elements and Periodicity in Properties,3,Modern periodic law and the present periodic table
+11,Chemistry,Chemistry Part I & II,,3,Classification of Elements and Periodicity in Properties,4,Nomenclature of elements with atomic number above 100
+11,Chemistry,Chemistry Part I & II,,3,Classification of Elements and Periodicity in Properties,5,"Electronic configuration and types of elements — s, p, d and f blocks"
+11,Chemistry,Chemistry Part I & II,,3,Classification of Elements and Periodicity in Properties,6,"Periodic trends — atomic and ionic radii, ionisation enthalpy, electron gain enthalpy, electronegativity, valency"
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,1,Kössel–Lewis approach and the octet rule
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,2,Formal charge
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,3,Ionic bond and lattice enthalpy
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,4,Bond parameters
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,5,Resonance
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,6,Polarity of bonds and dipole moment
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,7,VSEPR theory
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,8,Valence bond theory
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,9,Hybridisation
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,10,Molecular orbital theory
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,11,Bonding in homonuclear diatomic molecules
+11,Chemistry,Chemistry Part I & II,,4,Chemical Bonding and Molecular Structure,12,Hydrogen bonding
+11,Chemistry,Chemistry Part I & II,,5,Thermodynamics,1,"System, surroundings and types of systems"
+11,Chemistry,Chemistry Part I & II,,5,Thermodynamics,2,State functions
+11,Chemistry,Chemistry Part I & II,,5,Thermodynamics,3,"Work, heat and internal energy"
+11,Chemistry,Chemistry Part I & II,,5,Thermodynamics,4,First law of thermodynamics
+11,Chemistry,Chemistry Part I & II,,5,Thermodynamics,5,Enthalpy and Hess's law
+11,Chemistry,Chemistry Part I & II,,5,Thermodynamics,6,Measuring ΔU and ΔH — calorimetry
+11,Chemistry,Chemistry Part I & II,,5,Thermodynamics,7,"Enthalpy of reaction, formation, combustion, atomisation, bond enthalpy, solution"
+11,Chemistry,Chemistry Part I & II,,5,Thermodynamics,8,Spontaneity
+11,Chemistry,Chemistry Part I & II,,5,Thermodynamics,9,Entropy and the second law
+11,Chemistry,Chemistry Part I & II,,5,Thermodynamics,10,Gibbs energy
+11,Chemistry,Chemistry Part I & II,,5,Thermodynamics,11,Gibbs energy change and equilibrium
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,1,Equilibrium in physical processes
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,2,Equilibrium in chemical processes — dynamic equilibrium
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,3,Law of chemical equilibrium and equilibrium constant
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,4,Homogeneous and heterogeneous equilibria
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,5,Applications of equilibrium constants
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,6,"Relation between K, Q and Gibbs energy"
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,7,Le Chatelier's principle
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,8,Ionic equilibrium in solution
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,9,"Acids, bases and salts — Arrhenius, Brønsted–Lowry and Lewis concepts"
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,10,"Ionisation of acids and bases, the pH scale"
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,11,Buffer solutions
+11,Chemistry,Chemistry Part I & II,,6,Equilibrium,12,Solubility equilibria and solubility product
+11,Chemistry,Chemistry Part I & II,,7,Redox Reactions,1,Classical idea of redox reactions
+11,Chemistry,Chemistry Part I & II,,7,Redox Reactions,2,Redox reactions in terms of electron transfer
+11,Chemistry,Chemistry Part I & II,,7,Redox Reactions,3,Oxidation number
+11,Chemistry,Chemistry Part I & II,,7,Redox Reactions,4,Types of redox reactions
+11,Chemistry,Chemistry Part I & II,,7,Redox Reactions,5,Balancing redox reactions — oxidation number and half-reaction methods
+11,Chemistry,Chemistry Part I & II,,7,Redox Reactions,6,Redox reactions and electrode processes
+11,Chemistry,Chemistry Part I & II,,8,Organic Chemistry – Some Basic Principles and Techniques,1,Tetravalence of carbon and shapes of organic compounds
+11,Chemistry,Chemistry Part I & II,,8,Organic Chemistry – Some Basic Principles and Techniques,2,Structural representations
+11,Chemistry,Chemistry Part I & II,,8,Organic Chemistry – Some Basic Principles and Techniques,3,Classification of organic compounds
+11,Chemistry,Chemistry Part I & II,,8,Organic Chemistry – Some Basic Principles and Techniques,4,IUPAC nomenclature
+11,Chemistry,Chemistry Part I & II,,8,Organic Chemistry – Some Basic Principles and Techniques,5,Isomerism
+11,Chemistry,Chemistry Part I & II,,8,Organic Chemistry – Some Basic Principles and Techniques,6,"Reaction mechanism basics — bond fission, nucleophiles and electrophiles, electron movement"
+11,Chemistry,Chemistry Part I & II,,8,Organic Chemistry – Some Basic Principles and Techniques,7,"Inductive, resonance and electromeric effects, hyperconjugation"
+11,Chemistry,Chemistry Part I & II,,8,Organic Chemistry – Some Basic Principles and Techniques,8,Methods of purification
+11,Chemistry,Chemistry Part I & II,,8,Organic Chemistry – Some Basic Principles and Techniques,9,Qualitative analysis
+11,Chemistry,Chemistry Part I & II,,8,Organic Chemistry – Some Basic Principles and Techniques,10,Quantitative analysis
+11,Chemistry,Chemistry Part I & II,,9,Hydrocarbons,1,Classification of hydrocarbons
+11,Chemistry,Chemistry Part I & II,,9,Hydrocarbons,2,"Alkanes — nomenclature, isomerism, conformations, preparation, properties"
+11,Chemistry,Chemistry Part I & II,,9,Hydrocarbons,3,"Alkenes — structure, isomerism, preparation, properties, Markovnikov's rule"
+11,Chemistry,Chemistry Part I & II,,9,Hydrocarbons,4,"Alkynes — preparation, properties, acidic character"
+11,Chemistry,Chemistry Part I & II,,9,Hydrocarbons,5,"Aromatic hydrocarbons — benzene, aromaticity, electrophilic substitution, directive influence"
+11,Chemistry,Chemistry Part I & II,,9,Hydrocarbons,6,Carcinogenicity and toxicity
+11,Biology,Biology,,1,The Living World,1,What is 'living'
+11,Biology,Biology,,1,The Living World,2,Diversity in the living world
+11,Biology,Biology,,1,The Living World,3,"Taxonomic categories — species, genus, family, order, class, phylum, kingdom"
+11,Biology,Biology,,1,The Living World,4,Binomial nomenclature
+11,Biology,Biology,,2,Biological Classification,1,Five-kingdom classification
+11,Biology,Biology,,2,Biological Classification,2,Kingdom Monera
+11,Biology,Biology,,2,Biological Classification,3,Kingdom Protista
+11,Biology,Biology,,2,Biological Classification,4,Kingdom Fungi
+11,Biology,Biology,,2,Biological Classification,5,Kingdom Plantae
+11,Biology,Biology,,2,Biological Classification,6,Kingdom Animalia
+11,Biology,Biology,,2,Biological Classification,7,"Viruses, viroids and lichens"
+11,Biology,Biology,,3,Plant Kingdom,1,Algae
+11,Biology,Biology,,3,Plant Kingdom,2,Bryophytes
+11,Biology,Biology,,3,Plant Kingdom,3,Pteridophytes
+11,Biology,Biology,,3,Plant Kingdom,4,Gymnosperms
+11,Biology,Biology,,3,Plant Kingdom,5,Angiosperms
+11,Biology,Biology,,4,Animal Kingdom,1,"Basis of classification — levels of organisation, symmetry, germ layers, coelom, segmentation, notochord"
+11,Biology,Biology,,4,Animal Kingdom,2,"Classification of animals — Porifera, Coelenterata, Ctenophora, Platyhelminthes, Aschelminthes, Annelida, Arthropoda, Mollusca, Echinodermata, Hemichordata, Chordata"
+11,Biology,Biology,,5,Morphology of Flowering Plants,1,The root
+11,Biology,Biology,,5,Morphology of Flowering Plants,2,The stem
+11,Biology,Biology,,5,Morphology of Flowering Plants,3,The leaf
+11,Biology,Biology,,5,Morphology of Flowering Plants,4,The inflorescence
+11,Biology,Biology,,5,Morphology of Flowering Plants,5,The flower
+11,Biology,Biology,,5,Morphology of Flowering Plants,6,The fruit
+11,Biology,Biology,,5,Morphology of Flowering Plants,7,The seed
+11,Biology,Biology,,5,Morphology of Flowering Plants,8,Semi-technical description of a typical flowering plant
+11,Biology,Biology,,5,Morphology of Flowering Plants,9,Description of family Solanaceae
+11,Biology,Biology,,6,Anatomy of Flowering Plants,1,Tissues — meristematic and permanent
+11,Biology,Biology,,6,Anatomy of Flowering Plants,2,"Tissue systems — epidermal, ground, vascular"
+11,Biology,Biology,,6,Anatomy of Flowering Plants,3,"Anatomy of dicotyledonous and monocotyledonous plants — root, stem and leaf"
+11,Biology,Biology,,7,Structural Organisation in Animals,1,"Animal tissues — epithelial, connective, muscle, neural"
+11,Biology,Biology,,7,Structural Organisation in Animals,2,Frog — morphology and anatomy
+11,Biology,Biology,,8,Cell: The Unit of Life,1,What is a cell
+11,Biology,Biology,,8,Cell: The Unit of Life,2,Cell theory
+11,Biology,Biology,,8,Cell: The Unit of Life,3,An overview of the cell
+11,Biology,Biology,,8,Cell: The Unit of Life,4,Prokaryotic cells
+11,Biology,Biology,,8,Cell: The Unit of Life,5,"Eukaryotic cells — cell membrane, cell wall, endomembrane system, mitochondria, plastids, ribosomes, cytoskeleton, cilia and flagella, centrosome, nucleus, microbodies"
+11,Biology,Biology,,9,Biomolecules,1,How to analyse chemical composition
+11,Biology,Biology,,9,Biomolecules,2,Primary and secondary metabolites
+11,Biology,Biology,,9,Biomolecules,3,Biomacromolecules
+11,Biology,Biology,,9,Biomolecules,4,Proteins
+11,Biology,Biology,,9,Biomolecules,5,Polysaccharides
+11,Biology,Biology,,9,Biomolecules,6,Nucleic acids
+11,Biology,Biology,,9,Biomolecules,7,Structure of proteins
+11,Biology,Biology,,9,Biomolecules,8,"Enzymes — how they work, factors affecting activity, classification, cofactors"
+11,Biology,Biology,,10,Cell Cycle and Cell Division,1,Cell cycle and its phases
+11,Biology,Biology,,10,Cell Cycle and Cell Division,2,M phase
+11,Biology,Biology,,10,Cell Cycle and Cell Division,3,Significance of mitosis
+11,Biology,Biology,,10,Cell Cycle and Cell Division,4,Meiosis I and meiosis II
+11,Biology,Biology,,10,Cell Cycle and Cell Division,5,Significance of meiosis
+11,Biology,Biology,,11,Photosynthesis in Higher Plants,1,What we know and early experiments
+11,Biology,Biology,,11,Photosynthesis in Higher Plants,2,Where photosynthesis takes place
+11,Biology,Biology,,11,Photosynthesis in Higher Plants,3,Pigments involved
+11,Biology,Biology,,11,Photosynthesis in Higher Plants,4,Light reaction
+11,Biology,Biology,,11,Photosynthesis in Higher Plants,5,"Electron transport, splitting of water, cyclic and non-cyclic photophosphorylation"
+11,Biology,Biology,,11,Photosynthesis in Higher Plants,6,Chemiosmotic hypothesis
+11,Biology,Biology,,11,Photosynthesis in Higher Plants,7,Where ATP and NADPH are used — the Calvin cycle
+11,Biology,Biology,,11,Photosynthesis in Higher Plants,8,The C4 pathway
+11,Biology,Biology,,11,Photosynthesis in Higher Plants,9,Photorespiration
+11,Biology,Biology,,11,Photosynthesis in Higher Plants,10,Factors affecting photosynthesis
+11,Biology,Biology,,12,Respiration in Plants,1,Do plants breathe
+11,Biology,Biology,,12,Respiration in Plants,2,Glycolysis
+11,Biology,Biology,,12,Respiration in Plants,3,Fermentation
+11,Biology,Biology,,12,Respiration in Plants,4,"Aerobic respiration — Krebs cycle, electron transport system and oxidative phosphorylation"
+11,Biology,Biology,,12,Respiration in Plants,5,The respiratory balance sheet
+11,Biology,Biology,,12,Respiration in Plants,6,Amphibolic pathway
+11,Biology,Biology,,12,Respiration in Plants,7,Respiratory quotient
+11,Biology,Biology,,13,Plant Growth and Development,1,"Growth — phases, growth rates, conditions"
+11,Biology,Biology,,13,Plant Growth and Development,2,"Differentiation, dedifferentiation and redifferentiation"
+11,Biology,Biology,,13,Plant Growth and Development,3,Development
+11,Biology,Biology,,13,Plant Growth and Development,4,"Plant growth regulators — auxins, gibberellins, cytokinins, ethylene, abscisic acid"
+11,Biology,Biology,,14,Breathing and Exchange of Gases,1,Respiratory organs
+11,Biology,Biology,,14,Breathing and Exchange of Gases,2,Human respiratory system
+11,Biology,Biology,,14,Breathing and Exchange of Gases,3,Mechanism of breathing
+11,Biology,Biology,,14,Breathing and Exchange of Gases,4,Respiratory volumes and capacities
+11,Biology,Biology,,14,Breathing and Exchange of Gases,5,Exchange of gases
+11,Biology,Biology,,14,Breathing and Exchange of Gases,6,Transport of gases
+11,Biology,Biology,,14,Breathing and Exchange of Gases,7,Regulation of respiration
+11,Biology,Biology,,14,Breathing and Exchange of Gases,8,Disorders of the respiratory system
+11,Biology,Biology,,15,Body Fluids and Circulation,1,"Blood — plasma, formed elements, blood groups, coagulation"
+11,Biology,Biology,,15,Body Fluids and Circulation,2,Lymph (tissue fluid)
+11,Biology,Biology,,15,Body Fluids and Circulation,3,Circulatory pathways
+11,Biology,Biology,,15,Body Fluids and Circulation,4,Human circulatory system and the heart
+11,Biology,Biology,,15,Body Fluids and Circulation,5,Cardiac cycle
+11,Biology,Biology,,15,Body Fluids and Circulation,6,Electrocardiograph (ECG)
+11,Biology,Biology,,15,Body Fluids and Circulation,7,Double circulation
+11,Biology,Biology,,15,Body Fluids and Circulation,8,Regulation of cardiac activity
+11,Biology,Biology,,15,Body Fluids and Circulation,9,Disorders of the circulatory system
+11,Biology,Biology,,16,Excretory Products and their Elimination,1,Human excretory system
+11,Biology,Biology,,16,Excretory Products and their Elimination,2,Urine formation
+11,Biology,Biology,,16,Excretory Products and their Elimination,3,Function of the tubules
+11,Biology,Biology,,16,Excretory Products and their Elimination,4,Mechanism of concentration of the filtrate
+11,Biology,Biology,,16,Excretory Products and their Elimination,5,Regulation of kidney function
+11,Biology,Biology,,16,Excretory Products and their Elimination,6,Micturition
+11,Biology,Biology,,16,Excretory Products and their Elimination,7,Role of other organs in excretion
+11,Biology,Biology,,16,Excretory Products and their Elimination,8,"Disorders of the excretory system, dialysis"
+11,Biology,Biology,,17,Locomotion and Movement,1,Types of movement
+11,Biology,Biology,,17,Locomotion and Movement,2,Muscle — structure and mechanism of contraction
+11,Biology,Biology,,17,Locomotion and Movement,3,Skeletal system
+11,Biology,Biology,,17,Locomotion and Movement,4,Joints
+11,Biology,Biology,,17,Locomotion and Movement,5,Disorders of the muscular and skeletal system
+11,Biology,Biology,,18,Neural Control and Coordination,1,Neural system
+11,Biology,Biology,,18,Neural Control and Coordination,2,Human neural system
+11,Biology,Biology,,18,Neural Control and Coordination,3,Neuron as the structural and functional unit
+11,Biology,Biology,,18,Neural Control and Coordination,4,Generation and conduction of the nerve impulse
+11,Biology,Biology,,18,Neural Control and Coordination,5,Transmission of impulses — the synapse
+11,Biology,Biology,,18,Neural Control and Coordination,6,Central neural system — the brain
+11,Biology,Biology,,19,Chemical Coordination and Integration,1,Endocrine glands and hormones
+11,Biology,Biology,,19,Chemical Coordination and Integration,2,"Human endocrine system — hypothalamus, pituitary, pineal, thyroid, parathyroid, thymus, adrenal, pancreas, testis, ovary"
+11,Biology,Biology,,19,Chemical Coordination and Integration,3,"Hormones of the heart, kidney and gastrointestinal tract"
+11,Biology,Biology,,19,Chemical Coordination and Integration,4,Mechanism of hormone action
+11,Maths,Mathematics,,1,Sets,1,Sets and their representations
+11,Maths,Mathematics,,1,Sets,2,Empty set
+11,Maths,Mathematics,,1,Sets,3,Finite and infinite sets
+11,Maths,Mathematics,,1,Sets,4,Equal sets
+11,Maths,Mathematics,,1,Sets,5,Subsets and intervals
+11,Maths,Mathematics,,1,Sets,6,Power set
+11,Maths,Mathematics,,1,Sets,7,Universal set
+11,Maths,Mathematics,,1,Sets,8,Venn diagrams
+11,Maths,Mathematics,,1,Sets,9,"Operations on sets — union, intersection, difference"
+11,Maths,Mathematics,,1,Sets,10,Complement of a set
+11,Maths,Mathematics,,2,Relations and Functions,1,Cartesian product of sets
+11,Maths,Mathematics,,2,Relations and Functions,2,Relations
+11,Maths,Mathematics,,2,Relations and Functions,3,Functions — domain and range
+11,Maths,Mathematics,,2,Relations and Functions,4,Some functions and their graphs
+11,Maths,Mathematics,,2,Relations and Functions,5,Algebra of real functions
+11,Maths,Mathematics,,3,Trigonometric Functions,1,Angles — degree and radian measure
+11,Maths,Mathematics,,3,Trigonometric Functions,2,Trigonometric functions
+11,Maths,Mathematics,,3,Trigonometric Functions,3,"Signs, domain and range"
+11,Maths,Mathematics,,3,Trigonometric Functions,4,Trigonometric functions of sum and difference of two angles
+11,Maths,Mathematics,,4,Complex Numbers and Quadratic Equations,1,Complex numbers
+11,Maths,Mathematics,,4,Complex Numbers and Quadratic Equations,2,Algebra of complex numbers
+11,Maths,Mathematics,,4,Complex Numbers and Quadratic Equations,3,Modulus and conjugate
+11,Maths,Mathematics,,4,Complex Numbers and Quadratic Equations,4,Argand plane and polar representation
+11,Maths,Mathematics,,5,Linear Inequalities,1,Inequalities
+11,Maths,Mathematics,,5,Linear Inequalities,2,Algebraic solution of linear inequalities in one variable
+11,Maths,Mathematics,,5,Linear Inequalities,3,Graphical representation on the number line
+11,Maths,Mathematics,,6,Permutations and Combinations,1,Fundamental principle of counting
+11,Maths,Mathematics,,6,Permutations and Combinations,2,Permutations
+11,Maths,Mathematics,,6,Permutations and Combinations,3,Factorial notation
+11,Maths,Mathematics,,6,Permutations and Combinations,4,Combinations
+11,Maths,Mathematics,,7,Binomial Theorem,1,Binomial theorem for positive integral indices
+11,Maths,Mathematics,,7,Binomial Theorem,2,Pascal's triangle
+11,Maths,Mathematics,,7,Binomial Theorem,3,Expansions using the binomial theorem
+11,Maths,Mathematics,,8,Sequences and Series,1,Sequences
+11,Maths,Mathematics,,8,Sequences and Series,2,Series
+11,Maths,Mathematics,,8,Sequences and Series,3,Arithmetic progression
+11,Maths,Mathematics,,8,Sequences and Series,4,Geometric progression
+11,Maths,Mathematics,,8,Sequences and Series,5,Relationship between arithmetic mean and geometric mean
+11,Maths,Mathematics,,9,Straight Lines,1,Slope of a line
+11,Maths,Mathematics,,9,Straight Lines,2,Angle between two lines
+11,Maths,Mathematics,,9,Straight Lines,3,Various forms of the equation of a line
+11,Maths,Mathematics,,9,Straight Lines,4,Distance of a point from a line
+11,Maths,Mathematics,,10,Conic Sections,1,Sections of a cone
+11,Maths,Mathematics,,10,Conic Sections,2,Circle
+11,Maths,Mathematics,,10,Conic Sections,3,Parabola
+11,Maths,Mathematics,,10,Conic Sections,4,Ellipse
+11,Maths,Mathematics,,10,Conic Sections,5,"Hyperbola — standard equations, foci, latus rectum, eccentricity"
+11,Maths,Mathematics,,11,Introduction to Three Dimensional Geometry,1,Coordinate axes and coordinate planes in three dimensions
+11,Maths,Mathematics,,11,Introduction to Three Dimensional Geometry,2,Coordinates of a point in space
+11,Maths,Mathematics,,11,Introduction to Three Dimensional Geometry,3,Distance between two points
+11,Maths,Mathematics,,12,Limits and Derivatives,1,Intuitive idea of derivatives
+11,Maths,Mathematics,,12,Limits and Derivatives,2,Limits
+11,Maths,Mathematics,,12,Limits and Derivatives,3,Limits of polynomials and rational functions
+11,Maths,Mathematics,,12,Limits and Derivatives,4,Limits of trigonometric functions
+11,Maths,Mathematics,,12,Limits and Derivatives,5,Derivatives
+11,Maths,Mathematics,,12,Limits and Derivatives,6,Algebra of derivatives of functions
+11,Maths,Mathematics,,13,Statistics,1,Measures of dispersion
+11,Maths,Mathematics,,13,Statistics,2,Range
+11,Maths,Mathematics,,13,Statistics,3,Mean deviation
+11,Maths,Mathematics,,13,Statistics,4,Variance and standard deviation
+11,Maths,Mathematics,,14,Probability,1,Random experiments and sample space
+11,Maths,Mathematics,,14,Probability,2,Events — types and algebra of events
+11,Maths,Mathematics,,14,Probability,3,Axiomatic approach to probability
+11,Maths,Mathematics,,14,Probability,4,"Probability of 'not', 'and' and 'or' events"
+10,Physics,Science,,9,Light – Reflection and Refraction,1,Reflection of light
+10,Physics,Science,,9,Light – Reflection and Refraction,2,Spherical mirrors — concave and convex
+10,Physics,Science,,9,Light – Reflection and Refraction,3,Image formation and ray diagrams
+10,Physics,Science,,9,Light – Reflection and Refraction,4,Uses of spherical mirrors
+10,Physics,Science,,9,Light – Reflection and Refraction,5,"Sign convention, mirror formula and magnification"
+10,Physics,Science,,9,Light – Reflection and Refraction,6,Refraction through a glass slab
+10,Physics,Science,,9,Light – Reflection and Refraction,7,Refractive index
+10,Physics,Science,,9,Light – Reflection and Refraction,8,Refraction by spherical lenses
+10,Physics,Science,,9,Light – Reflection and Refraction,9,Image formation by lenses
+10,Physics,Science,,9,Light – Reflection and Refraction,10,Lens formula and magnification
+10,Physics,Science,,9,Light – Reflection and Refraction,11,Power of a lens
+10,Physics,Science,,10,The Human Eye and the Colourful World,1,The human eye and power of accommodation
+10,Physics,Science,,10,The Human Eye and the Colourful World,2,"Defects of vision and their correction — myopia, hypermetropia, presbyopia"
+10,Physics,Science,,10,The Human Eye and the Colourful World,3,Refraction of light through a prism
+10,Physics,Science,,10,The Human Eye and the Colourful World,4,Dispersion of white light
+10,Physics,Science,,10,The Human Eye and the Colourful World,5,"Atmospheric refraction — twinkling of stars, early sunrise and delayed sunset"
+10,Physics,Science,,10,The Human Eye and the Colourful World,6,"Scattering of light — Tyndall effect, blue sky, reddish sun at sunrise"
+10,Physics,Science,,11,Electricity,1,Electric current and circuit
+10,Physics,Science,,11,Electricity,2,Electric potential and potential difference
+10,Physics,Science,,11,Electricity,3,Circuit diagrams
+10,Physics,Science,,11,Electricity,4,Ohm's law
+10,Physics,Science,,11,Electricity,5,"Factors on which resistance depends, resistivity"
+10,Physics,Science,,11,Electricity,6,Resistors in series and in parallel
+10,Physics,Science,,11,Electricity,7,Heating effect of electric current and its applications
+10,Physics,Science,,11,Electricity,8,Electric power
+10,Physics,Science,,12,Magnetic Effects of Electric Current,1,Magnetic field and field lines
+10,Physics,Science,,12,Magnetic Effects of Electric Current,2,Field due to a current-carrying straight conductor — right-hand thumb rule
+10,Physics,Science,,12,Magnetic Effects of Electric Current,3,Field due to a circular loop
+10,Physics,Science,,12,Magnetic Effects of Electric Current,4,Field due to a solenoid
+10,Physics,Science,,12,Magnetic Effects of Electric Current,5,Force on a current-carrying conductor in a magnetic field — Fleming's left-hand rule
+10,Physics,Science,,12,Magnetic Effects of Electric Current,6,Domestic electric circuits
+10,Chemistry,Science,,1,Chemical Reactions and Equations,1,Chemical equations — writing and balancing
+10,Chemistry,Science,,1,Chemical Reactions and Equations,2,"Types of reactions — combination, decomposition, displacement, double displacement"
+10,Chemistry,Science,,1,Chemical Reactions and Equations,3,Oxidation and reduction (redox)
+10,Chemistry,Science,,1,Chemical Reactions and Equations,4,Effects of oxidation in everyday life — corrosion and rancidity
+10,Chemistry,Science,,2,"Acids, Bases and Salts",1,Chemical properties of acids and bases
+10,Chemistry,Science,,2,"Acids, Bases and Salts",2,"Reactions with metals, carbonates and hydrogencarbonates"
+10,Chemistry,Science,,2,"Acids, Bases and Salts",3,Neutralisation
+10,Chemistry,Science,,2,"Acids, Bases and Salts",4,Acids and bases in water
+10,Chemistry,Science,,2,"Acids, Bases and Salts",5,Strength of acid and base solutions — the pH scale
+10,Chemistry,Science,,2,"Acids, Bases and Salts",6,Importance of pH in everyday life
+10,Chemistry,Science,,2,"Acids, Bases and Salts",7,Salts — family of salts and their pH
+10,Chemistry,Science,,2,"Acids, Bases and Salts",8,"Chemicals from common salt — sodium hydroxide, bleaching powder, baking soda, washing soda"
+10,Chemistry,Science,,2,"Acids, Bases and Salts",9,Water of crystallisation and plaster of Paris
+10,Chemistry,Science,,3,Metals and Non-metals,1,Physical properties
+10,Chemistry,Science,,3,Metals and Non-metals,2,"Chemical properties of metals — reactions with oxygen, water, acids and salt solutions"
+10,Chemistry,Science,,3,Metals and Non-metals,3,The reactivity series
+10,Chemistry,Science,,3,Metals and Non-metals,4,How metals and non-metals react — ionic compounds and their properties
+10,Chemistry,Science,,3,Metals and Non-metals,5,Occurrence of metals
+10,Chemistry,Science,,3,Metals and Non-metals,6,"Extraction — enrichment of ores, reduction, refining"
+10,Chemistry,Science,,3,Metals and Non-metals,7,"Corrosion and its prevention, alloys"
+10,Chemistry,Science,,4,Carbon and its Compounds,1,Bonding in carbon — the covalent bond
+10,Chemistry,Science,,4,Carbon and its Compounds,2,Versatile nature of carbon — catenation and tetravalency
+10,Chemistry,Science,,4,Carbon and its Compounds,3,Saturated and unsaturated compounds
+10,Chemistry,Science,,4,Carbon and its Compounds,4,"Chains, branches and rings"
+10,Chemistry,Science,,4,Carbon and its Compounds,5,Homologous series
+10,Chemistry,Science,,4,Carbon and its Compounds,6,Functional groups
+10,Chemistry,Science,,4,Carbon and its Compounds,7,Nomenclature of carbon compounds
+10,Chemistry,Science,,4,Carbon and its Compounds,8,"Chemical properties — combustion, oxidation, addition, substitution"
+10,Chemistry,Science,,4,Carbon and its Compounds,9,Ethanol and ethanoic acid
+10,Chemistry,Science,,4,Carbon and its Compounds,10,Soaps and detergents
+10,Biology,Science,,5,Life Processes,1,What are life processes
+10,Biology,Science,,5,Life Processes,2,Nutrition — autotrophic (photosynthesis) and heterotrophic
+10,Biology,Science,,5,Life Processes,3,Nutrition in human beings — the digestive system
+10,Biology,Science,,5,Life Processes,4,Respiration — aerobic and anaerobic
+10,Biology,Science,,5,Life Processes,5,Human respiratory system
+10,Biology,Science,,5,Life Processes,6,"Transportation — heart, blood vessels, blood and lymph"
+10,Biology,Science,,5,Life Processes,7,"Transport in plants — xylem, phloem, transpiration"
+10,Biology,Science,,5,Life Processes,8,Excretion — human excretory system and the nephron
+10,Biology,Science,,5,Life Processes,9,Excretion in plants
+10,Biology,Science,,6,Control and Coordination,1,Nervous system in animals
+10,Biology,Science,,6,Control and Coordination,2,Reflex action and reflex arc
+10,Biology,Science,,6,Control and Coordination,3,The human brain
+10,Biology,Science,,6,Control and Coordination,4,Coordination in plants — immediate responses and tropic movements
+10,Biology,Science,,6,Control and Coordination,5,Plant hormones
+10,Biology,Science,,6,Control and Coordination,6,Hormones in animals — endocrine glands
+10,Biology,Science,,7,How do Organisms Reproduce?,1,Do organisms create exact copies — DNA copying and variation
+10,Biology,Science,,7,How do Organisms Reproduce?,2,"Asexual reproduction — fission, fragmentation, regeneration, budding, vegetative propagation, spore formation"
+10,Biology,Science,,7,How do Organisms Reproduce?,3,Why the sexual mode of reproduction
+10,Biology,Science,,7,How do Organisms Reproduce?,4,Sexual reproduction in flowering plants
+10,Biology,Science,,7,How do Organisms Reproduce?,5,Reproduction in human beings — male and female reproductive systems
+10,Biology,Science,,7,How do Organisms Reproduce?,6,Reproductive health and contraception
+10,Biology,Science,,8,Heredity,1,Accumulation of variation during reproduction
+10,Biology,Science,,8,Heredity,2,Inherited traits
+10,Biology,Science,,8,Heredity,3,Mendel's contributions — monohybrid and dihybrid crosses
+10,Biology,Science,,8,Heredity,4,How traits get expressed
+10,Biology,Science,,8,Heredity,5,Sex determination
+10,Biology,Science,,13,Our Environment,1,Ecosystem and its components
+10,Biology,Science,,13,Our Environment,2,Food chains and food webs
+10,Biology,Science,,13,Our Environment,3,Trophic levels and the 10 per cent law
+10,Biology,Science,,13,Our Environment,4,Biological magnification
+10,Biology,Science,,13,Our Environment,5,How our activities affect the environment — ozone layer depletion
+10,Biology,Science,,13,Our Environment,6,Managing garbage — biodegradable and non-biodegradable waste
+10,Maths,Mathematics,,1,Real Numbers,1,Fundamental Theorem of Arithmetic
+10,Maths,Mathematics,,1,Real Numbers,2,HCF and LCM by prime factorisation
+10,Maths,Mathematics,,1,Real Numbers,3,Revisiting irrational numbers — proofs of irrationality
+10,Maths,Mathematics,,2,Polynomials,1,Geometrical meaning of the zeroes of a polynomial
+10,Maths,Mathematics,,2,Polynomials,2,Relationship between zeroes and coefficients of a quadratic polynomial
+10,Maths,Mathematics,,3,Pair of Linear Equations in Two Variables,1,Pair of linear equations in two variables
+10,Maths,Mathematics,,3,Pair of Linear Equations in Two Variables,2,Graphical method of solution
+10,Maths,Mathematics,,3,Pair of Linear Equations in Two Variables,3,"Consistency — unique, infinitely many or no solutions"
+10,Maths,Mathematics,,3,Pair of Linear Equations in Two Variables,4,Algebraic methods — substitution and elimination
+10,Maths,Mathematics,,4,Quadratic Equations,1,Standard form of a quadratic equation
+10,Maths,Mathematics,,4,Quadratic Equations,2,Solution by factorisation
+10,Maths,Mathematics,,4,Quadratic Equations,3,Quadratic formula
+10,Maths,Mathematics,,4,Quadratic Equations,4,Nature of roots and the discriminant
+10,Maths,Mathematics,,5,Arithmetic Progressions,1,Introduction to arithmetic progressions
+10,Maths,Mathematics,,5,Arithmetic Progressions,2,nth term of an AP
+10,Maths,Mathematics,,5,Arithmetic Progressions,3,Sum of the first n terms of an AP
+10,Maths,Mathematics,,6,Triangles,1,Similar figures
+10,Maths,Mathematics,,6,Triangles,2,Similarity of triangles
+10,Maths,Mathematics,,6,Triangles,3,Basic proportionality theorem (Thales theorem)
+10,Maths,Mathematics,,6,Triangles,4,"Criteria for similarity — AAA, SSS, SAS"
+10,Maths,Mathematics,,7,Coordinate Geometry,1,Distance formula
+10,Maths,Mathematics,,7,Coordinate Geometry,2,Section formula
+10,Maths,Mathematics,,8,Introduction to Trigonometry,1,Trigonometric ratios
+10,Maths,Mathematics,,8,Introduction to Trigonometry,2,"Trigonometric ratios of specific angles (0°, 30°, 45°, 60°, 90°)"
+10,Maths,Mathematics,,8,Introduction to Trigonometry,3,Trigonometric identities
+10,Maths,Mathematics,,9,Some Applications of Trigonometry,1,Heights and distances
+10,Maths,Mathematics,,9,Some Applications of Trigonometry,2,Angles of elevation and depression
+10,Maths,Mathematics,,10,Circles,1,Tangent to a circle
+10,Maths,Mathematics,,10,Circles,2,Tangent is perpendicular to the radius
+10,Maths,Mathematics,,10,Circles,3,Number of tangents from a point on a circle
+10,Maths,Mathematics,,10,Circles,4,Lengths of tangents from an external point are equal
+10,Maths,Mathematics,,11,Areas Related to Circles,1,Length of an arc
+10,Maths,Mathematics,,11,Areas Related to Circles,2,Area of a sector
+10,Maths,Mathematics,,11,Areas Related to Circles,3,Area of a segment of a circle
+10,Maths,Mathematics,,12,Surface Areas and Volumes,1,Surface area of a combination of solids
+10,Maths,Mathematics,,12,Surface Areas and Volumes,2,Volume of a combination of solids
+10,Maths,Mathematics,,13,Statistics,1,"Mean of grouped data — direct, assumed mean and step-deviation methods"
+10,Maths,Mathematics,,13,Statistics,2,Mode of grouped data
+10,Maths,Mathematics,,13,Statistics,3,Median of grouped data
+10,Maths,Mathematics,,14,Probability,1,Theoretical (classical) probability
+10,Maths,Mathematics,,14,Probability,2,Complementary events
+10,Maths,Mathematics,,14,Probability,3,"Problems with coins, dice and playing cards"
+9,Physics,Exploration,,4,Describing Motion Around Us,1,"Rest, motion and frame of reference"
+9,Physics,Exploration,,4,Describing Motion Around Us,2,Distance and displacement
+9,Physics,Exploration,,4,Describing Motion Around Us,3,Speed and velocity
+9,Physics,Exploration,,4,Describing Motion Around Us,4,Acceleration
+9,Physics,Exploration,,4,Describing Motion Around Us,5,Distance–time and velocity–time graphs
+9,Physics,Exploration,,4,Describing Motion Around Us,6,Uniform circular motion
+9,Physics,Exploration,,6,How Forces Affect Motion,1,Force as a push or a pull
+9,Physics,Exploration,,6,How Forces Affect Motion,2,"Effects of force — change in speed, direction or shape"
+9,Physics,Exploration,,6,How Forces Affect Motion,3,Balanced and unbalanced forces
+9,Physics,Exploration,,6,How Forces Affect Motion,4,Force as the cause of acceleration (F = ma)
+9,Physics,Exploration,,7,"Work, Energy, and Simple Machines",1,Work
+9,Physics,Exploration,,7,"Work, Energy, and Simple Machines",2,Energy
+9,Physics,Exploration,,7,"Work, Energy, and Simple Machines",3,Power
+9,Physics,Exploration,,7,"Work, Energy, and Simple Machines",4,Simple machines
+9,Physics,Exploration,,7,"Work, Energy, and Simple Machines",5,Mechanical advantage
+9,Physics,Exploration,,7,"Work, Energy, and Simple Machines",6,Everyday applications
+9,Physics,Exploration,,10,Sound Waves: Characteristics and Applications,1,Sound is produced by vibrating objects
+9,Physics,Exploration,,10,Sound Waves: Characteristics and Applications,2,Sound needs a medium
+9,Physics,Exploration,,10,Sound Waves: Characteristics and Applications,3,"Frequency, amplitude and wavelength"
+9,Physics,Exploration,,10,Sound Waves: Characteristics and Applications,4,The wave relation v = fλ
+9,Physics,Exploration,,10,Sound Waves: Characteristics and Applications,5,Applications in communication and measurement — reverberation and echolocation
+9,Physics,Exploration,,10,Sound Waves: Characteristics and Applications,6,Human hearing
+9,Chemistry,Exploration,,5,Exploring Mixtures and their Separation,1,Mixtures and their components
+9,Chemistry,Exploration,,5,Exploring Mixtures and their Separation,2,Why we separate mixtures
+9,Chemistry,Exploration,,5,Exploring Mixtures and their Separation,3,"Filtration, evaporation and sedimentation"
+9,Chemistry,Exploration,,5,Exploring Mixtures and their Separation,4,"Separating funnel, sublimation and centrifugation"
+9,Chemistry,Exploration,,5,Exploring Mixtures and their Separation,5,"Choosing a method by size, solubility, boiling point or magnetism"
+9,Chemistry,Exploration,,5,Exploring Mixtures and their Separation,6,Colloids — Tyndall effect and coagulation
+9,Chemistry,Exploration,,5,Exploring Mixtures and their Separation,7,Everyday applications
+9,Chemistry,Exploration,,8,Journey Inside the Atom,1,The atom as the basic unit of matter
+9,Chemistry,Exploration,,8,Journey Inside the Atom,2,"Subatomic particles — electron, proton, neutron"
+9,Chemistry,Exploration,,8,Journey Inside the Atom,3,Atomic models
+9,Chemistry,Exploration,,8,Journey Inside the Atom,4,The nucleus
+9,Chemistry,Exploration,,8,Journey Inside the Atom,5,The role of scientific models
+9,Chemistry,Exploration,,9,Atomic Foundations of Matter,1,Particles that make up matter
+9,Chemistry,Exploration,,9,Atomic Foundations of Matter,2,Elements and compounds
+9,Chemistry,Exploration,,9,Atomic Foundations of Matter,3,How atoms relate to the properties of materials
+9,Chemistry,Exploration,,9,Atomic Foundations of Matter,4,Chemical symbols and formulae
+9,Biology,Exploration,,2,Cell: The Building Block of Life,1,The idea of the cell
+9,Biology,Exploration,,2,Cell: The Building Block of Life,2,"Cell structure — membrane, cytoplasm, nucleus, organelles"
+9,Biology,Exploration,,2,Cell: The Building Block of Life,3,Seeing cells with a microscope
+9,Biology,Exploration,,2,Cell: The Building Block of Life,4,Plant and animal cells compared
+9,Biology,Exploration,,2,Cell: The Building Block of Life,5,How structure relates to function
+9,Biology,Exploration,,3,Tissues in Action,1,What a tissue is
+9,Biology,Exploration,,3,Tissues in Action,2,"Plant tissues for growth, support and transport"
+9,Biology,Exploration,,3,Tissues in Action,3,"Animal tissues — epithelial, muscular, nervous, connective"
+9,Biology,Exploration,,3,Tissues in Action,4,How tissues support body functions
+9,Biology,Exploration,,3,Tissues in Action,5,Levels of organisation from cells to organ systems
+9,Biology,Exploration,,11,Reproduction: How Life Continues,1,Reproduction and producing offspring
+9,Biology,Exploration,,11,Reproduction: How Life Continues,2,Continuity of life
+9,Biology,Exploration,,11,Reproduction: How Life Continues,3,Asexual and sexual reproduction
+9,Biology,Exploration,,11,Reproduction: How Life Continues,4,Growth and development
+9,Biology,Exploration,,11,Reproduction: How Life Continues,5,Variation and continuity of populations
+9,Biology,Exploration,,12,Patterns in Life: Diversity and Classification,1,Variety of living organisms
+9,Biology,Exploration,,12,Patterns in Life: Diversity and Classification,2,Grouping organisms by their features
+9,Biology,Exploration,,12,Patterns in Life: Diversity and Classification,3,Similarities and differences among life forms
+9,Biology,Exploration,,12,Patterns in Life: Diversity and Classification,4,Observing structural traits
+9,Biology,Exploration,,12,Patterns in Life: Diversity and Classification,5,Ordered levels of biological classification
+9,Integrated science,Exploration,,1,Exploration: Entering the World of Secondary Science,1,Observation and focused questions
+9,Integrated science,Exploration,,1,Exploration: Entering the World of Secondary Science,2,Investigation and simple experiments
+9,Integrated science,Exploration,,1,Exploration: Entering the World of Secondary Science,3,Evidence-based conclusions
+9,Integrated science,Exploration,,1,Exploration: Entering the World of Secondary Science,4,Clear scientific communication
+9,Integrated science,Exploration,,1,Exploration: Entering the World of Secondary Science,5,"Links with mathematics, technology, arts and social sciences"
+9,Integrated science,Exploration,,13,"Earth as a System: Energy, Matter, and Life",1,Earth's interconnected spheres
+9,Integrated science,Exploration,,13,"Earth as a System: Energy, Matter, and Life",2,Flow of energy through Earth systems
+9,Integrated science,Exploration,,13,"Earth as a System: Energy, Matter, and Life",3,Cycling of matter — biogeochemical cycles
+9,Integrated science,Exploration,,13,"Earth as a System: Energy, Matter, and Life",4,Climate
+9,Integrated science,Exploration,,13,"Earth as a System: Energy, Matter, and Life",5,Living things and their environment
+9,Integrated science,Exploration,,13,"Earth as a System: Energy, Matter, and Life",6,Systems thinking
+9,Maths,Ganita Manjari,Part 1,1,Orienting Yourself: The Use of Coordinates,1,"Cartesian plane — axes, origin, quadrants, ordered pairs"
+9,Maths,Ganita Manjari,Part 1,1,Orienting Yourself: The Use of Coordinates,2,Plotting and reading points
+9,Maths,Ganita Manjari,Part 1,1,Orienting Yourself: The Use of Coordinates,3,Distance between two points
+9,Maths,Ganita Manjari,Part 1,1,Orienting Yourself: The Use of Coordinates,4,Midpoint of a line segment
+9,Maths,Ganita Manjari,Part 1,1,Orienting Yourself: The Use of Coordinates,5,Graph paper and grids
+9,Maths,Ganita Manjari,Part 1,2,Introduction to Linear Polynomials,1,"Variables, constants and terms"
+9,Maths,Ganita Manjari,Part 1,2,Introduction to Linear Polynomials,2,Linear polynomials and their values
+9,Maths,Ganita Manjari,Part 1,2,Introduction to Linear Polynomials,3,Writing rules from number and visual patterns
+9,Maths,Ganita Manjari,Part 1,2,Introduction to Linear Polynomials,4,Graphs of linear relationships
+9,Maths,Ganita Manjari,Part 1,2,Introduction to Linear Polynomials,5,Linking the algebraic and graphical views
+9,Maths,Ganita Manjari,Part 1,3,The World of Numbers,1,Rational numbers on the number line
+9,Maths,Ganita Manjari,Part 1,3,The World of Numbers,2,Density of rational numbers
+9,Maths,Ganita Manjari,Part 1,3,The World of Numbers,3,Irrational numbers
+9,Maths,Ganita Manjari,Part 1,3,The World of Numbers,4,Proofs of irrationality
+9,Maths,Ganita Manjari,Part 1,3,The World of Numbers,5,Square root spiral and geometric constructions
+9,Maths,Ganita Manjari,Part 1,4,Exploring Algebraic Identities,1,Standard algebraic identities
+9,Maths,Ganita Manjari,Part 1,4,Exploring Algebraic Identities,2,"Expansion, factorisation and simplification"
+9,Maths,Ganita Manjari,Part 1,4,Exploring Algebraic Identities,3,Geometric meaning of identities
+9,Maths,Ganita Manjari,Part 1,5,"I'm Up and Down, and Round and Round",1,"Circle basics — centre, radius, chord, arc, circumference"
+9,Maths,Ganita Manjari,Part 1,5,"I'm Up and Down, and Round and Round",2,Relationships between chords and arcs
+9,Maths,Ganita Manjari,Part 1,5,"I'm Up and Down, and Round and Round",3,Angles formed by chords and arcs
+9,Maths,Ganita Manjari,Part 1,5,"I'm Up and Down, and Round and Round",4,Cyclic figures
+9,Maths,Ganita Manjari,Part 1,5,"I'm Up and Down, and Round and Round",5,Reasoning from diagrams
+9,Maths,Ganita Manjari,Part 1,6,Measuring Space: Perimeter and Area,1,Perimeter and area of plane figures
+9,Maths,Ganita Manjari,Part 1,6,Measuring Space: Perimeter and Area,2,Circumference and area of a circle
+9,Maths,Ganita Manjari,Part 1,6,Measuring Space: Perimeter and Area,3,Visual and historical derivations of formulae
+9,Maths,Ganita Manjari,Part 1,6,Measuring Space: Perimeter and Area,4,Real-life measurement problems
+9,Maths,Ganita Manjari,Part 1,7,The Mathematics of Maybe: Introduction to Probability,1,Randomness and chance events
+9,Maths,Ganita Manjari,Part 1,7,The Mathematics of Maybe: Introduction to Probability,2,Listing and organising outcomes
+9,Maths,Ganita Manjari,Part 1,7,The Mathematics of Maybe: Introduction to Probability,3,Empirical and theoretical probability
+9,Maths,Ganita Manjari,Part 1,7,The Mathematics of Maybe: Introduction to Probability,4,Outcome tables and tree diagrams
+9,Maths,Ganita Manjari,Part 1,8,Predicting What Comes Next: Exploring Sequences and Progressions,1,Recognising patterns and listing terms
+9,Maths,Ganita Manjari,Part 1,8,Predicting What Comes Next: Exploring Sequences and Progressions,2,Explicit and recursive rules
+9,Maths,Ganita Manjari,Part 1,8,Predicting What Comes Next: Exploring Sequences and Progressions,3,Arithmetic progressions
+9,Maths,Ganita Manjari,Part 1,8,Predicting What Comes Next: Exploring Sequences and Progressions,4,Geometric progressions
+9,Maths,Ganita Manjari,Part 1,8,Predicting What Comes Next: Exploring Sequences and Progressions,5,Visual patterns and fractals
+9,Maths,Ganita Manjari,Part 2,9,Propositions and their Converses,1,Mathematical statements (propositions)
+9,Maths,Ganita Manjari,Part 2,9,Propositions and their Converses,2,'If–then' statements and their converses
+9,Maths,Ganita Manjari,Part 2,9,Propositions and their Converses,3,Justifying why a statement is true
+9,Maths,Ganita Manjari,Part 2,9,Propositions and their Converses,4,Counterexamples
+9,Maths,Ganita Manjari,Part 2,10,How Quantities Combine: Understanding Data,1,Organising and interpreting data
+9,Maths,Ganita Manjari,Part 2,10,How Quantities Combine: Understanding Data,2,How quantities combine in data
+9,Maths,Ganita Manjari,Part 2,11,The World of Algorithms,1,Algorithmic thinking
+9,Maths,Ganita Manjari,Part 2,11,The World of Algorithms,2,Step-by-step procedures for solving problems
+9,Maths,Ganita Manjari,Part 2,12,Quadrilaterals,1,Properties of quadrilaterals
+9,Maths,Ganita Manjari,Part 2,12,Quadrilaterals,2,Reasoning-based results with justification
+9,Maths,Ganita Manjari,Part 2,13,"Two Variables, One Line",1,Linear equations in two variables
+9,Maths,Ganita Manjari,Part 2,13,"Two Variables, One Line",2,Solutions and their graph as a straight line
+9,Maths,Ganita Manjari,Part 2,14,Math of Space: Surface Area and Volume,1,Surface area of solids
+9,Maths,Ganita Manjari,Part 2,14,Math of Space: Surface Area and Volume,2,Volume of solids
+8,Physics,Curiosity,,4,Electricity: Magnetic and Heating Effects,1,Magnetic effect of electric current
+8,Physics,Curiosity,,4,Electricity: Magnetic and Heating Effects,2,Electromagnets and their uses
+8,Physics,Curiosity,,4,Electricity: Magnetic and Heating Effects,3,Heating effect of current in wires
+8,Physics,Curiosity,,4,Electricity: Magnetic and Heating Effects,4,Uses of the heating effect
+8,Physics,Curiosity,,4,Electricity: Magnetic and Heating Effects,5,How batteries generate electricity
+8,Physics,Curiosity,,5,Exploring Forces,1,What forces do
+8,Physics,Curiosity,,5,Exploring Forces,2,Forces as interactions
+8,Physics,Curiosity,,5,Exploring Forces,3,"Contact and non-contact forces — muscular, friction, magnetic, electrostatic, gravitational"
+8,Physics,Curiosity,,5,Exploring Forces,4,Weight and how to measure it
+8,Physics,Curiosity,,5,Exploring Forces,5,Floating and sinking
+8,Physics,Curiosity,,6,"Pressure, Winds, Storms, and Cyclones",1,Pressure
+8,Physics,Curiosity,,6,"Pressure, Winds, Storms, and Cyclones",2,Pressure in liquids
+8,Physics,Curiosity,,6,"Pressure, Winds, Storms, and Cyclones",3,Air pressure
+8,Physics,Curiosity,,6,"Pressure, Winds, Storms, and Cyclones",4,How winds form
+8,Physics,Curiosity,,6,"Pressure, Winds, Storms, and Cyclones",5,High-speed winds and low pressure
+8,Physics,Curiosity,,6,"Pressure, Winds, Storms, and Cyclones",6,Thunderstorms and lightning
+8,Physics,Curiosity,,6,"Pressure, Winds, Storms, and Cyclones",7,Cyclones — formation and safety
+8,Physics,Curiosity,,10,Light: Mirrors and Lenses,1,Laws of reflection
+8,Physics,Curiosity,,10,Light: Mirrors and Lenses,2,Spherical mirrors — concave and convex
+8,Physics,Curiosity,,10,Light: Mirrors and Lenses,3,Characteristics of images formed by mirrors
+8,Physics,Curiosity,,10,Light: Mirrors and Lenses,4,Uses of mirrors
+8,Physics,Curiosity,,10,Light: Mirrors and Lenses,5,Lenses — convex and concave
+8,Physics,Curiosity,,10,Light: Mirrors and Lenses,6,Images formed by lenses
+8,Physics,Curiosity,,11,Keeping Time with the Skies,1,Changing appearance of the Moon — phases
+8,Physics,Curiosity,,11,Keeping Time with the Skies,2,"Origins of calendars — lunar, solar, lunisolar"
+8,Physics,Curiosity,,11,Keeping Time with the Skies,3,Festivals linked to astronomy
+8,Physics,Curiosity,,11,Keeping Time with the Skies,4,Artificial satellites
+8,Chemistry,Curiosity,,7,Particulate Nature of Matter,1,What matter is made of
+8,Chemistry,Curiosity,,7,Particulate Nature of Matter,2,What decides the state of matter
+8,Chemistry,Curiosity,,7,Particulate Nature of Matter,3,Spaces between particles
+8,Chemistry,Curiosity,,7,Particulate Nature of Matter,4,"Movement of particles in solids, liquids and gases"
+8,Chemistry,Curiosity,,8,"Nature of Matter: Elements, Compounds, and Mixtures",1,Mixtures
+8,Chemistry,Curiosity,,8,"Nature of Matter: Elements, Compounds, and Mixtures",2,Pure substances and their types
+8,Chemistry,Curiosity,,8,"Nature of Matter: Elements, Compounds, and Mixtures",3,"Elements, compounds and their uses"
+8,Chemistry,Curiosity,,8,"Nature of Matter: Elements, Compounds, and Mixtures",4,Minerals
+8,Chemistry,Curiosity,,9,"The Amazing World of Solutes, Solvents, and Solutions",1,"Solute, solvent and solution"
+8,Chemistry,Curiosity,,9,"The Amazing World of Solutes, Solvents, and Solutions",2,Solubility of solids
+8,Chemistry,Curiosity,,9,"The Amazing World of Solutes, Solvents, and Solutions",3,Solubility of gases
+8,Chemistry,Curiosity,,9,"The Amazing World of Solutes, Solvents, and Solutions",4,Density
+8,Chemistry,Curiosity,,9,"The Amazing World of Solutes, Solvents, and Solutions",5,Why objects float or sink
+8,Biology,Curiosity,,2,The Invisible Living World: Beyond Our Naked Eye,1,The cell — basic unit of life
+8,Biology,Curiosity,,2,The Invisible Living World: Beyond Our Naked Eye,2,Levels of organisation in the body
+8,Biology,Curiosity,,2,The Invisible Living World: Beyond Our Naked Eye,3,Microorganisms around us
+8,Biology,Curiosity,,2,The Invisible Living World: Beyond Our Naked Eye,4,How humans and microbes are connected
+8,Biology,Curiosity,,3,Health: The Ultimate Treasure,1,What health means
+8,Biology,Curiosity,,3,Health: The Ultimate Treasure,2,Staying healthy
+8,Biology,Curiosity,,3,Health: The Ultimate Treasure,3,Recognising illness
+8,Biology,Curiosity,,3,Health: The Ultimate Treasure,4,Causes and types of disease
+8,Biology,Curiosity,,3,Health: The Ultimate Treasure,5,Prevention and control of disease
+8,Biology,Curiosity,,12,How Nature Works in Harmony,1,How we perceive our surroundings
+8,Biology,Curiosity,,12,How Nature Works in Harmony,2,Organisms living together
+8,Biology,Curiosity,,12,How Nature Works in Harmony,3,Role of each organism
+8,Biology,Curiosity,,12,How Nature Works in Harmony,4,Types of interactions
+8,Biology,Curiosity,,12,How Nature Works in Harmony,5,Food chains
+8,Biology,Curiosity,,12,How Nature Works in Harmony,6,Waste in nature
+8,Biology,Curiosity,,12,How Nature Works in Harmony,7,Cascading changes
+8,Biology,Curiosity,,12,How Nature Works in Harmony,8,Balance and benefits of ecosystems
+8,Integrated science,Curiosity,,1,Exploring the Investigative World of Science,1,How scientists investigate
+8,Integrated science,Curiosity,,1,Exploring the Investigative World of Science,2,"Observation, measurement and classification"
+8,Integrated science,Curiosity,,1,Exploring the Investigative World of Science,3,Experimentation and reasoning
+8,Integrated science,Curiosity,,1,Exploring the Investigative World of Science,4,Interpreting evidence
+8,Integrated science,Curiosity,,13,"Our Home: Earth, a Unique Life Sustaining Planet",1,What makes Earth unique
+8,Integrated science,Curiosity,,13,"Our Home: Earth, a Unique Life Sustaining Planet",2,Planets of the Solar System
+8,Integrated science,Curiosity,,13,"Our Home: Earth, a Unique Life Sustaining Planet",3,Conditions that sustain life
+8,Integrated science,Curiosity,,13,"Our Home: Earth, a Unique Life Sustaining Planet",4,Threats to life on Earth
+8,Maths,Ganita Prakash,Part 1,1,A Square and A Cube,1,Square numbers and their patterns
+8,Maths,Ganita Prakash,Part 1,1,A Square and A Cube,2,Square roots
+8,Maths,Ganita Prakash,Part 1,1,A Square and A Cube,3,Cube numbers and their patterns
+8,Maths,Ganita Prakash,Part 1,1,A Square and A Cube,4,Cube roots
+8,Maths,Ganita Prakash,Part 1,1,A Square and A Cube,5,Visualising squares and cubes
+8,Maths,Ganita Prakash,Part 1,2,Power Play,1,Exponents and powers
+8,Maths,Ganita Prakash,Part 1,2,Power Play,2,Powers of 10
+8,Maths,Ganita Prakash,Part 1,2,Power Play,3,Laws of exponents
+8,Maths,Ganita Prakash,Part 1,2,Power Play,4,Writing very large numbers compactly
+8,Maths,Ganita Prakash,Part 1,3,A Story of Numbers,1,How number systems developed
+8,Maths,Ganita Prakash,Part 1,3,A Story of Numbers,2,Ways of representing numbers
+8,Maths,Ganita Prakash,Part 1,3,A Story of Numbers,3,Place value
+8,Maths,Ganita Prakash,Part 1,4,Quadrilaterals,1,Four-sided figures
+8,Maths,Ganita Prakash,Part 1,4,Quadrilaterals,2,"Properties of sides, angles and diagonals"
+8,Maths,Ganita Prakash,Part 1,4,Quadrilaterals,3,Classifying quadrilaterals
+8,Maths,Ganita Prakash,Part 1,5,Number Play,1,Properties of numbers
+8,Maths,Ganita Prakash,Part 1,5,Number Play,2,Number patterns
+8,Maths,Ganita Prakash,Part 1,5,Number Play,3,Reasoning with numbers
+8,Maths,Ganita Prakash,Part 1,6,"We Distribute, Yet Things Multiply",1,The distributive law
+8,Maths,Ganita Prakash,Part 1,6,"We Distribute, Yet Things Multiply",2,Multiplying algebraic expressions
+8,Maths,Ganita Prakash,Part 1,6,"We Distribute, Yet Things Multiply",3,Working with expressions
+8,Maths,Ganita Prakash,Part 1,7,Proportional Reasoning–1,1,Ratio and comparison
+8,Maths,Ganita Prakash,Part 1,7,Proportional Reasoning–1,2,Proportional thinking
+8,Maths,Ganita Prakash,Part 1,7,Proportional Reasoning–1,3,Rule of three
+8,Maths,Ganita Prakash,Part 1,7,Proportional Reasoning–1,4,Unequal sharing
+8,Maths,Ganita Prakash,Part 1,7,Proportional Reasoning–1,5,Unit conversion
+8,Maths,Ganita Prakash,Part 2,1,Fractions in Disguise,1,Percentages
+8,Maths,Ganita Prakash,Part 2,1,Fractions in Disguise,2,Applications of percentages
+8,Maths,Ganita Prakash,Part 2,2,The Baudhayana-Pythagoras Theorem,1,Right triangles
+8,Maths,Ganita Prakash,Part 2,2,The Baudhayana-Pythagoras Theorem,2,Relation between side lengths
+8,Maths,Ganita Prakash,Part 2,2,The Baudhayana-Pythagoras Theorem,3,Proof-based thinking
+8,Maths,Ganita Prakash,Part 2,3,Proportional Reasoning–2,1,Pie charts
+8,Maths,Ganita Prakash,Part 2,3,Proportional Reasoning–2,2,Inverse proportion
+8,Maths,Ganita Prakash,Part 2,4,Exploring Some Geometric Themes,1,3D geometry and visualisation
+8,Maths,Ganita Prakash,Part 2,4,Exploring Some Geometric Themes,2,Fractals
+8,Maths,Ganita Prakash,Part 2,5,Tales by Dots and Lines,1,Arithmetic mean
+8,Maths,Ganita Prakash,Part 2,5,Tales by Dots and Lines,2,Line graphs
+8,Maths,Ganita Prakash,Part 2,5,Tales by Dots and Lines,3,Interpreting data
+8,Maths,Ganita Prakash,Part 2,6,Algebra Play,1,Algebraic modelling
+8,Maths,Ganita Prakash,Part 2,6,Algebra Play,2,Expressions for real-world situations
+8,Maths,Ganita Prakash,Part 2,7,Area,1,Area of triangles
+8,Maths,Ganita Prakash,Part 2,7,Area,2,Area of quadrilaterals
+7,Physics,Curiosity,,3,Electricity: Circuits and their Components,1,Electric cells and batteries
+7,Physics,Curiosity,,3,Electricity: Circuits and their Components,2,Lamps and switches
+7,Physics,Curiosity,,3,Electricity: Circuits and their Components,3,Electric circuits
+7,Physics,Curiosity,,3,Electricity: Circuits and their Components,4,Circuit diagrams and symbols
+7,Physics,Curiosity,,3,Electricity: Circuits and their Components,5,Conductors and insulators
+7,Physics,Curiosity,,7,Heat Transfer in Nature,1,Conduction
+7,Physics,Curiosity,,7,Heat Transfer in Nature,2,Convection
+7,Physics,Curiosity,,7,Heat Transfer in Nature,3,Radiation
+7,Physics,Curiosity,,7,Heat Transfer in Nature,4,Land and sea breezes
+7,Physics,Curiosity,,7,Heat Transfer in Nature,5,The water cycle
+7,Physics,Curiosity,,7,Heat Transfer in Nature,6,Seepage of water beneath the Earth
+7,Physics,Curiosity,,8,Measurement of Time and Motion,1,Measuring time
+7,Physics,Curiosity,,8,Measurement of Time and Motion,2,The simple pendulum
+7,Physics,Curiosity,,8,Measurement of Time and Motion,3,Speed
+7,Physics,Curiosity,,8,Measurement of Time and Motion,4,"Relation between speed, distance and time"
+7,Physics,Curiosity,,8,Measurement of Time and Motion,5,Uniform and non-uniform motion
+7,Physics,Curiosity,,11,Light: Shadows and Reflections,1,Sources of light
+7,Physics,Curiosity,,11,Light: Shadows and Reflections,2,Light travels in a straight line
+7,Physics,Curiosity,,11,Light: Shadows and Reflections,3,"Transparent, translucent and opaque materials"
+7,Physics,Curiosity,,11,Light: Shadows and Reflections,4,Shadows
+7,Physics,Curiosity,,11,Light: Shadows and Reflections,5,Reflection and images in a plane mirror
+7,Physics,Curiosity,,11,Light: Shadows and Reflections,6,Pinhole camera
+7,Physics,Curiosity,,11,Light: Shadows and Reflections,7,Periscope and kaleidoscope
+7,Physics,Curiosity,,12,"Earth, Moon, and the Sun",1,Earth's rotation
+7,Physics,Curiosity,,12,"Earth, Moon, and the Sun",2,Earth's revolution
+7,Physics,Curiosity,,12,"Earth, Moon, and the Sun",3,Changes in the night sky
+7,Physics,Curiosity,,12,"Earth, Moon, and the Sun",4,Seasons
+7,Physics,Curiosity,,12,"Earth, Moon, and the Sun",5,Solar and lunar eclipses
+7,Chemistry,Curiosity,,2,"Exploring Substances: Acidic, Basic, and Neutral",1,Nature as a laboratory
+7,Chemistry,Curiosity,,2,"Exploring Substances: Acidic, Basic, and Neutral",2,"Indicators — litmus, red rose, turmeric"
+7,Chemistry,Curiosity,,2,"Exploring Substances: Acidic, Basic, and Neutral",3,"Acidic, basic and neutral substances"
+7,Chemistry,Curiosity,,2,"Exploring Substances: Acidic, Basic, and Neutral",4,Acid–base reactions
+7,Chemistry,Curiosity,,2,"Exploring Substances: Acidic, Basic, and Neutral",5,Neutralisation in daily life
+7,Chemistry,Curiosity,,4,The World of Metals and Non-metals,1,"Properties of metals — malleability, ductility, sonority, conduction"
+7,Chemistry,Curiosity,,4,The World of Metals and Non-metals,2,Reactions of metals with air and water
+7,Chemistry,Curiosity,,4,The World of Metals and Non-metals,3,Non-metals and their properties
+7,Chemistry,Curiosity,,4,The World of Metals and Non-metals,4,Uses of metals and non-metals
+7,Chemistry,Curiosity,,5,Changes Around Us: Physical and Chemical,1,Physical changes
+7,Chemistry,Curiosity,,5,Changes Around Us: Physical and Chemical,2,Chemical changes
+7,Chemistry,Curiosity,,5,Changes Around Us: Physical and Chemical,3,Rusting
+7,Chemistry,Curiosity,,5,Changes Around Us: Physical and Chemical,4,Combustion
+7,Chemistry,Curiosity,,5,Changes Around Us: Physical and Chemical,5,Reversible and irreversible changes
+7,Chemistry,Curiosity,,5,Changes Around Us: Physical and Chemical,6,Desirable and undesirable changes
+7,Chemistry,Curiosity,,5,Changes Around Us: Physical and Chemical,7,Slow natural changes — weathering and erosion
+7,Biology,Curiosity,,6,Adolescence: A Stage of Growth and Change,1,Physical changes in adolescence
+7,Biology,Curiosity,,6,Adolescence: A Stage of Growth and Change,2,Emotional changes
+7,Biology,Curiosity,,6,Adolescence: A Stage of Growth and Change,3,Nutrition
+7,Biology,Curiosity,,6,Adolescence: A Stage of Growth and Change,4,Hygiene
+7,Biology,Curiosity,,6,Adolescence: A Stage of Growth and Change,5,Physical activity
+7,Biology,Curiosity,,6,Adolescence: A Stage of Growth and Change,6,Social life
+7,Biology,Curiosity,,6,Adolescence: A Stage of Growth and Change,7,Avoiding harmful substances
+7,Biology,Curiosity,,9,Life Processes in Animals,1,Nutrition in animals
+7,Biology,Curiosity,,9,Life Processes in Animals,2,Digestion in humans
+7,Biology,Curiosity,,9,Life Processes in Animals,3,Digestion in other animals
+7,Biology,Curiosity,,9,Life Processes in Animals,4,Respiration in humans
+7,Biology,Curiosity,,9,Life Processes in Animals,5,Respiration in other animals
+7,Biology,Curiosity,,10,Life Processes in Plants,1,How plants grow
+7,Biology,Curiosity,,10,Life Processes in Plants,2,Photosynthesis
+7,Biology,Curiosity,,10,Life Processes in Plants,3,Gas exchange through leaves
+7,Biology,Curiosity,,10,Life Processes in Plants,4,Transport of water and minerals
+7,Biology,Curiosity,,10,Life Processes in Plants,5,Transport of food
+7,Biology,Curiosity,,10,Life Processes in Plants,6,Respiration in plants
+7,Integrated science,Curiosity,,1,The Ever-Evolving World of Science,1,"Science as a growing, changing body of knowledge"
+7,Integrated science,Curiosity,,1,The Ever-Evolving World of Science,2,Recap of earlier learning
+7,Integrated science,Curiosity,,1,The Ever-Evolving World of Science,3,Questioning and exploring
+7,Maths,Ganita Prakash,Part 1,1,Large Numbers Around Us,1,Lakhs and crores
+7,Maths,Ganita Prakash,Part 1,1,Large Numbers Around Us,2,Millions and billions
+7,Maths,Ganita Prakash,Part 1,1,Large Numbers Around Us,3,Place value for large numbers
+7,Maths,Ganita Prakash,Part 1,1,Large Numbers Around Us,4,Indian and international systems
+7,Maths,Ganita Prakash,Part 1,1,Large Numbers Around Us,5,Estimating large numbers
+7,Maths,Ganita Prakash,Part 1,2,Arithmetic Expressions,1,Expressions with several operations
+7,Maths,Ganita Prakash,Part 1,2,Arithmetic Expressions,2,Brackets
+7,Maths,Ganita Prakash,Part 1,2,Arithmetic Expressions,3,Order of operations
+7,Maths,Ganita Prakash,Part 1,2,Arithmetic Expressions,4,Swapping and grouping terms
+7,Maths,Ganita Prakash,Part 1,3,A Peek Beyond the Point,1,Decimal numbers and the decimal point
+7,Maths,Ganita Prakash,Part 1,3,A Peek Beyond the Point,2,Place value of decimals
+7,Maths,Ganita Prakash,Part 1,3,A Peek Beyond the Point,3,Decimals on the number line
+7,Maths,Ganita Prakash,Part 1,3,A Peek Beyond the Point,4,Adding and subtracting decimals
+7,Maths,Ganita Prakash,Part 1,4,Expressions using Letter-Numbers,1,Letter-numbers (variables)
+7,Maths,Ganita Prakash,Part 1,4,Expressions using Letter-Numbers,2,Writing simple algebraic expressions
+7,Maths,Ganita Prakash,Part 1,4,Expressions using Letter-Numbers,3,Simplifying and evaluating expressions
+7,Maths,Ganita Prakash,Part 1,5,Parallel and Intersecting Lines,1,Lines and angles
+7,Maths,Ganita Prakash,Part 1,5,Parallel and Intersecting Lines,2,Intersecting lines and the angles they make
+7,Maths,Ganita Prakash,Part 1,5,Parallel and Intersecting Lines,3,Parallel lines
+7,Maths,Ganita Prakash,Part 1,5,Parallel and Intersecting Lines,4,Transversals and the angles formed
+7,Maths,Ganita Prakash,Part 1,6,Number Play,1,Number puzzles
+7,Maths,Ganita Prakash,Part 1,6,Number Play,2,Patterns
+7,Maths,Ganita Prakash,Part 1,6,Number Play,3,Parity — odd and even
+7,Maths,Ganita Prakash,Part 1,6,Number Play,4,Sequences
+7,Maths,Ganita Prakash,Part 1,6,Number Play,5,Cryptarithms
+7,Maths,Ganita Prakash,Part 1,7,A Tale of Three Intersecting Lines,1,Triangles and their sides
+7,Maths,Ganita Prakash,Part 1,7,A Tale of Three Intersecting Lines,2,Triangle inequality
+7,Maths,Ganita Prakash,Part 1,7,A Tale of Three Intersecting Lines,3,Angle properties of triangles
+7,Maths,Ganita Prakash,Part 1,7,A Tale of Three Intersecting Lines,4,Constructing triangles
+7,Maths,Ganita Prakash,Part 1,8,Working with Fractions,1,Multiplying fractions
+7,Maths,Ganita Prakash,Part 1,8,Working with Fractions,2,Dividing fractions
+7,Maths,Ganita Prakash,Part 1,8,Working with Fractions,3,Fraction of a fraction
+7,Maths,Ganita Prakash,Part 2,1,Geometric Twins,1,Congruence
+7,Maths,Ganita Prakash,Part 2,1,Geometric Twins,2,Matching plane figures
+7,Maths,Ganita Prakash,Part 2,1,Geometric Twins,3,Congruent triangles
+7,Maths,Ganita Prakash,Part 2,2,Operations with Integers,1,Multiplying integers
+7,Maths,Ganita Prakash,Part 2,2,Operations with Integers,2,Dividing integers
+7,Maths,Ganita Prakash,Part 2,2,Operations with Integers,3,Rules for signs
+7,Maths,Ganita Prakash,Part 2,3,Finding Common Ground,1,Factors and multiples
+7,Maths,Ganita Prakash,Part 2,3,Finding Common Ground,2,Prime factorisation
+7,Maths,Ganita Prakash,Part 2,3,Finding Common Ground,3,HCF
+7,Maths,Ganita Prakash,Part 2,3,Finding Common Ground,4,LCM
+7,Maths,Ganita Prakash,Part 2,4,Another Peek Beyond the Point,1,Multiplying decimals
+7,Maths,Ganita Prakash,Part 2,4,Another Peek Beyond the Point,2,Dividing decimals
+7,Maths,Ganita Prakash,Part 2,4,Another Peek Beyond the Point,3,Real-life uses of decimals
+7,Maths,Ganita Prakash,Part 2,5,Connecting the Dots…,1,Mean
+7,Maths,Ganita Prakash,Part 2,5,Connecting the Dots…,2,Median
+7,Maths,Ganita Prakash,Part 2,5,Connecting the Dots…,3,Mode
+7,Maths,Ganita Prakash,Part 2,5,Connecting the Dots…,4,Interpreting data
+7,Maths,Ganita Prakash,Part 2,6,Constructions and Tilings,1,Practical geometry
+7,Maths,Ganita Prakash,Part 2,6,Constructions and Tilings,2,Constructing shapes
+7,Maths,Ganita Prakash,Part 2,6,Constructions and Tilings,3,Tiling patterns
+7,Maths,Ganita Prakash,Part 2,7,Finding the Unknown,1,Simple equations
+7,Maths,Ganita Prakash,Part 2,7,Finding the Unknown,2,Finding unknown values
+6,Physics,Curiosity,,4,Exploring Magnets,1,Magnetic and non-magnetic materials
+6,Physics,Curiosity,,4,Exploring Magnets,2,Poles of a magnet
+6,Physics,Curiosity,,4,Exploring Magnets,3,Finding directions with a compass
+6,Physics,Curiosity,,4,Exploring Magnets,4,Attraction and repulsion
+6,Physics,Curiosity,,4,Exploring Magnets,5,Making your own magnet
+6,Physics,Curiosity,,4,Exploring Magnets,6,Keeping magnets safe
+6,Physics,Curiosity,,5,Measurement of Length and Motion,1,"Early ways of measuring — handspan, cubit, angul"
+6,Physics,Curiosity,,5,Measurement of Length and Motion,2,Need for standard units
+6,Physics,Curiosity,,5,Measurement of Length and Motion,3,The metre and SI units
+6,Physics,Curiosity,,5,Measurement of Length and Motion,4,Correct way of measuring length
+6,Physics,Curiosity,,5,Measurement of Length and Motion,5,Measuring curved lines
+6,Physics,Curiosity,,5,Measurement of Length and Motion,6,"Types of motion — linear, circular, periodic"
+6,Physics,Curiosity,,7,Temperature and its Measurement,1,Hot and cold — why touch is unreliable
+6,Physics,Curiosity,,7,Temperature and its Measurement,2,Temperature and the Celsius scale
+6,Physics,Curiosity,,7,Temperature and its Measurement,3,Clinical thermometer
+6,Physics,Curiosity,,7,Temperature and its Measurement,4,Laboratory thermometer
+6,Physics,Curiosity,,7,Temperature and its Measurement,5,Digital thermometer
+6,Physics,Curiosity,,7,Temperature and its Measurement,6,Normal body temperature
+6,Physics,Curiosity,,12,Beyond Earth,1,"Stars and constellations — Saptarishi, Orion, the Pole Star"
+6,Physics,Curiosity,,12,Beyond Earth,2,"The Solar System — Sun, planets, dwarf planets, moons"
+6,Physics,Curiosity,,12,Beyond Earth,3,Asteroids and comets
+6,Physics,Curiosity,,12,Beyond Earth,4,Our Moon
+6,Physics,Curiosity,,12,Beyond Earth,5,Watching the night sky and light pollution
+6,Physics,Curiosity,,12,Beyond Earth,6,India's space missions
+6,Chemistry,Curiosity,,6,Materials Around Us,1,Objects and the materials they are made of
+6,Chemistry,Curiosity,,6,Materials Around Us,2,"Properties — lustre, hardness, solubility, transparency"
+6,Chemistry,Curiosity,,6,Materials Around Us,3,Floating and sinking
+6,Chemistry,Curiosity,,6,Materials Around Us,4,Sorting and grouping materials
+6,Chemistry,Curiosity,,6,Materials Around Us,5,Choosing materials for a use
+6,Chemistry,Curiosity,,8,A Journey through States of Water,1,"Water as solid, liquid and gas"
+6,Chemistry,Curiosity,,8,A Journey through States of Water,2,Melting and freezing
+6,Chemistry,Curiosity,,8,A Journey through States of Water,3,Evaporation and condensation
+6,Chemistry,Curiosity,,8,A Journey through States of Water,4,Factors affecting evaporation
+6,Chemistry,Curiosity,,8,A Journey through States of Water,5,Cooling by evaporation
+6,Chemistry,Curiosity,,8,A Journey through States of Water,6,"Properties of solids, liquids and gases"
+6,Chemistry,Curiosity,,9,Methods of Separation in Everyday Life,1,Why we separate substances
+6,Chemistry,Curiosity,,9,Methods of Separation in Everyday Life,2,"Handpicking, threshing and winnowing"
+6,Chemistry,Curiosity,,9,Methods of Separation in Everyday Life,3,Sieving
+6,Chemistry,Curiosity,,9,Methods of Separation in Everyday Life,4,Sedimentation and decantation
+6,Chemistry,Curiosity,,9,Methods of Separation in Everyday Life,5,Filtration
+6,Chemistry,Curiosity,,9,Methods of Separation in Everyday Life,6,Evaporation
+6,Chemistry,Curiosity,,9,Methods of Separation in Everyday Life,7,Churning
+6,Biology,Curiosity,,2,Diversity in the Living World,1,Plants in different regions
+6,Biology,Curiosity,,2,Diversity in the Living World,2,"Herbs, shrubs, trees, climbers and creepers"
+6,Biology,Curiosity,,2,Diversity in the Living World,3,Leaf venation — parallel and reticulate
+6,Biology,Curiosity,,2,Diversity in the Living World,4,Taproot and fibrous roots
+6,Biology,Curiosity,,2,Diversity in the Living World,5,Seeds — monocots and dicots
+6,Biology,Curiosity,,2,Diversity in the Living World,6,Animals and their habitats
+6,Biology,Curiosity,,2,Diversity in the Living World,7,Adaptations
+6,Biology,Curiosity,,2,Diversity in the Living World,8,Conserving biodiversity
+6,Biology,Curiosity,,3,Mindful Eating: A Path to a Healthy Body,1,Food across regions of India
+6,Biology,Curiosity,,3,Mindful Eating: A Path to a Healthy Body,2,"Components of food — carbohydrates, proteins, fats, vitamins, minerals"
+6,Biology,Curiosity,,3,Mindful Eating: A Path to a Healthy Body,3,Dietary fibre and water
+6,Biology,Curiosity,,3,Mindful Eating: A Path to a Healthy Body,4,"Tests for starch, protein and fat"
+6,Biology,Curiosity,,3,Mindful Eating: A Path to a Healthy Body,5,Balanced diet
+6,Biology,Curiosity,,3,Mindful Eating: A Path to a Healthy Body,6,Deficiency diseases
+6,Biology,Curiosity,,3,Mindful Eating: A Path to a Healthy Body,7,Millets and traditional foods
+6,Biology,Curiosity,,3,Mindful Eating: A Path to a Healthy Body,8,Healthy eating habits
+6,Biology,Curiosity,,10,Living Creatures: Exploring their Characteristics,1,Living and non-living things
+6,Biology,Curiosity,,10,Living Creatures: Exploring their Characteristics,2,"Characteristics of living things — movement, nutrition, respiration, growth, reproduction, excretion, response"
+6,Biology,Curiosity,,10,Living Creatures: Exploring their Characteristics,3,Life cycles of animals
+6,Biology,Curiosity,,10,Living Creatures: Exploring their Characteristics,4,Seed germination and the conditions it needs
+6,Integrated science,Curiosity,,1,The Wonderful World of Science,1,Science is everywhere
+6,Integrated science,Curiosity,,1,The Wonderful World of Science,2,Curiosity and asking questions
+6,Integrated science,Curiosity,,1,The Wonderful World of Science,3,"Steps of the scientific method — observe, question, guess, test, conclude"
+6,Integrated science,Curiosity,,11,Nature's Treasures,1,"Natural resources — air, water, sunlight, soil, forests, minerals, fossil fuels"
+6,Integrated science,Curiosity,,11,Nature's Treasures,2,Renewable and non-renewable resources
+6,Integrated science,Curiosity,,11,Nature's Treasures,3,Why conservation matters
+6,Integrated science,Curiosity,,11,Nature's Treasures,4,Sustainable use and traditional practices
+6,Maths,Ganita Prakash,,1,Patterns in Mathematics,1,What mathematics is
+6,Maths,Ganita Prakash,,1,Patterns in Mathematics,2,"Number sequences — counting, odd, even, triangular, square, cube numbers"
+6,Maths,Ganita Prakash,,1,Patterns in Mathematics,3,Virahānka numbers and powers of 2
+6,Maths,Ganita Prakash,,1,Patterns in Mathematics,4,Visualising number sequences
+6,Maths,Ganita Prakash,,1,Patterns in Mathematics,5,Relations among sequences
+6,Maths,Ganita Prakash,,1,Patterns in Mathematics,6,Patterns in shapes
+6,Maths,Ganita Prakash,,2,Lines and Angles,1,"Point, line segment, line and ray"
+6,Maths,Ganita Prakash,,2,Lines and Angles,2,Angles and their naming
+6,Maths,Ganita Prakash,,2,Lines and Angles,3,Comparing angles
+6,Maths,Ganita Prakash,,2,Lines and Angles,4,Measuring angles with a protractor
+6,Maths,Ganita Prakash,,2,Lines and Angles,5,"Types of angles — acute, right, obtuse, straight, reflex"
+6,Maths,Ganita Prakash,,3,Number Play,1,Numbers that tell us things
+6,Maths,Ganita Prakash,,3,Number Play,2,Supercells
+6,Maths,Ganita Prakash,,3,Number Play,3,Patterns on the number line
+6,Maths,Ganita Prakash,,3,Number Play,4,Playing with digits
+6,Maths,Ganita Prakash,,3,Number Play,5,Palindromic numbers
+6,Maths,Ganita Prakash,,3,Number Play,6,Kaprekar's constant 6174
+6,Maths,Ganita Prakash,,3,Number Play,7,Clock and calendar numbers
+6,Maths,Ganita Prakash,,3,Number Play,8,Mental maths
+6,Maths,Ganita Prakash,,3,Number Play,9,Collatz conjecture
+6,Maths,Ganita Prakash,,3,Number Play,10,Estimation
+6,Maths,Ganita Prakash,,3,Number Play,11,Games and winning strategies
+6,Maths,Ganita Prakash,,4,Data Handling and Presentation,1,Collecting and organising data
+6,Maths,Ganita Prakash,,4,Data Handling and Presentation,2,Tally marks
+6,Maths,Ganita Prakash,,4,Data Handling and Presentation,3,Pictographs
+6,Maths,Ganita Prakash,,4,Data Handling and Presentation,4,Bar graphs
+6,Maths,Ganita Prakash,,4,Data Handling and Presentation,5,Choosing a scale
+6,Maths,Ganita Prakash,,5,Prime Time,1,Common multiples and common factors
+6,Maths,Ganita Prakash,,5,Prime Time,2,Prime and composite numbers
+6,Maths,Ganita Prakash,,5,Prime Time,3,Sieve of Eratosthenes
+6,Maths,Ganita Prakash,,5,Prime Time,4,Co-prime numbers
+6,Maths,Ganita Prakash,,5,Prime Time,5,Prime factorisation
+6,Maths,Ganita Prakash,,5,Prime Time,6,Divisibility tests
+6,Maths,Ganita Prakash,,6,Perimeter and Area,1,"Perimeter of rectangles, squares, triangles and regular polygons"
+6,Maths,Ganita Prakash,,6,Perimeter and Area,2,Area
+6,Maths,Ganita Prakash,,6,Perimeter and Area,3,Area of rectangles and squares
+6,Maths,Ganita Prakash,,6,Perimeter and Area,4,Area of a triangle
+6,Maths,Ganita Prakash,,6,Perimeter and Area,5,Area on squared paper
+6,Maths,Ganita Prakash,,7,Fractions,1,Fractional units and equal shares
+6,Maths,Ganita Prakash,,7,Fractions,2,Measuring with fractional units
+6,Maths,Ganita Prakash,,7,Fractions,3,Fractions on the number line
+6,Maths,Ganita Prakash,,7,Fractions,4,Mixed fractions
+6,Maths,Ganita Prakash,,7,Fractions,5,Equivalent fractions and simplest form
+6,Maths,Ganita Prakash,,7,Fractions,6,Comparing fractions
+6,Maths,Ganita Prakash,,7,Fractions,7,Adding and subtracting fractions
+6,Maths,Ganita Prakash,,8,Playing with Constructions,1,Drawing with a compass and ruler
+6,Maths,Ganita Prakash,,8,Playing with Constructions,2,Constructing squares and rectangles
+6,Maths,Ganita Prakash,,8,Playing with Constructions,3,Diagonals of a rectangle
+6,Maths,Ganita Prakash,,8,Playing with Constructions,4,Points equidistant from two points
+6,Maths,Ganita Prakash,,9,Symmetry,1,Line of symmetry
+6,Maths,Ganita Prakash,,9,Symmetry,2,Reflection symmetry
+6,Maths,Ganita Prakash,,9,Symmetry,3,Rotational symmetry — angle and order
+6,Maths,Ganita Prakash,,9,Symmetry,4,Symmetry in nature and art
+6,Maths,Ganita Prakash,,10,The Other Side of Zero,1,Negative numbers and integers
+6,Maths,Ganita Prakash,,10,The Other Side of Zero,2,Integers on the number line
+6,Maths,Ganita Prakash,,10,The Other Side of Zero,3,Adding and subtracting integers
+6,Maths,Ganita Prakash,,10,The Other Side of Zero,4,"Integers in real life — temperature, sea level, floors of a building"

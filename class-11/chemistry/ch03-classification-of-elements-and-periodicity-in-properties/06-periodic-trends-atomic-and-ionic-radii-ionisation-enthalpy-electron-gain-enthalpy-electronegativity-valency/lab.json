@@ -1,0 +1,29 @@
+{
+  "slug": "periodic-trends-atomic-and-ionic-radii-ionisation-enthalpy-electron-gain-enthalpy-electronegativity-valency-c11",
+  "title": "Periodic trends — atomic and ionic radii, ionisation enthalpy, electron gain enthalpy, electronegativity, valency",
+  "description": "Explore periodic trends — atomic and ionic radii, ionisation enthalpy, electron gain enthalpy, electronegativity, valency: adjust the controls, observe how chemical quantities or particles respond, and compare the result with the governing relation.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 3,
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topicNo": 6,
+    "topic": "Periodic trends — atomic and ionic radii, ionisation enthalpy, electron gain enthalpy, electronegativity, valency"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Classification of Elements and Periodicity in Properties Explorer",
+    "description": "Explore Periodic trends — atomic and ionic radii, ionisation enthalpy, electron gain enthalpy, electronegativity, valency with its interactive chemical model.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore the model",
+    "Compare the result",
+    "Predict from the relation"
+  ]
+}

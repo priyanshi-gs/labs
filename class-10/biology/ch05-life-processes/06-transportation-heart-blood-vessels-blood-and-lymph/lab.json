@@ -1,0 +1,29 @@
+{
+  "slug": "transportation-heart-blood-vessels-blood-and-lymph-c10",
+  "title": "Transportation — heart, blood vessels, blood and lymph",
+  "description": "Explore Transportation — heart, blood vessels, blood and lymph through an interactive Class 10 Biology model.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Life Processes",
+    "topicNo": 6,
+    "topic": "Transportation — heart, blood vessels, blood and lymph"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Transportation — heart, blood vessels, blood and lymph Explorer",
+    "description": "Demonstrate your understanding of Transportation — heart, blood vessels, blood and lymph.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore Transportation — heart, blood vessels, blood and lymph",
+    "Adjust values for Transportation — heart, blood vessels, blood and lymph",
+    "Compare settings for Transportation — heart, blood vessels, blood and lymph"
+  ]
+}

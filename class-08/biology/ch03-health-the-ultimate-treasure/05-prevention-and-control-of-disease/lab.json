@@ -1,0 +1,19 @@
+{
+  "slug": "prevention-and-control-of-disease-c8",
+  "title": "Prevention and control of disease",
+  "description": "Explore prevention and control of disease through an interactive 3D Class 8 Biology model.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Health: The Ultimate Treasure",
+    "topicNo": 5,
+    "topic": "Prevention and control of disease"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}

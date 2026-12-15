@@ -1,0 +1,30 @@
+{
+  "slug": "types-of-reactions-combination-decomposition-displacement-double-displacement-c10",
+  "title": "Types of reactions — combination, decomposition, displacement, double displacement",
+  "description": "Run real NCERT reactions of each type — combination (CaO + H₂O, burning Mg and coal), decomposition (heating FeSO₄, CaCO₃, Pb(NO₃)₂; AgCl in sunlight; electrolysis of water), displacement (Fe or Zn in CuSO₄) and double displacement (BaSO₄ and PbI₂ precipitates) — with balanced equations, live masses showing conservation of mass, and a reactivity-series investigation of displacement.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 1,
+    "chapter": "Chemical Reactions and Equations",
+    "topicNo": 2,
+    "topic": "Types of reactions — combination, decomposition, displacement, double displacement"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Types of reactions — combination, decomposition, displacement, double displacement Explorer",
+    "description": "Demonstrate your understanding of Types of reactions — combination, decomposition, displacement, double displacement.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Choose a reaction of each type and watch reactants change into products with the correct observations",
+    "Change the starting mass and reaction progress to see live masses of every reactant and product and check conservation of mass",
+    "Identify the energy needed for decomposition (heat, light, electricity) and spot exothermic combination reactions",
+    "Predict and test which metal displaces another from its salt solution using the reactivity series, recording trials in a table"
+  ]
+}

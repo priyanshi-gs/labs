@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cells, EMF and Internal Resistance | Class 12 Physics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="26" height="26"><rect x="3.5" y="8" width="25" height="16" rx="4" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="3 2.4"/><path d="M10 11 v10" stroke="#FFC20E" stroke-width="2.4" stroke-linecap="round"/><path d="M13.5 13.5 v5" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><path d="M3.5 16 h6.5 M13.5 16 h2 l1.5 -3 l2 6 l2 -6 l1.5 3 h6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28.5" cy="16" r="2" fill="#DC143C"/></svg>
+    </div>
+    <div class="titles">
+      <p class="eyebrow">Class 12 · Physics · Ch 3 Current Electricity</p>
+      <h1>Cells, EMF and Internal Resistance</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Activities">
+    <button role="tab" data-tab="terminal" aria-selected="true"><span class="num">1</span>Terminal Voltage</button>
+    <button role="tab" data-tab="vi" aria-selected="false"><span class="num">2</span>V–I Graph of a Cell</button>
+    <button role="tab" data-tab="short" aria-selected="false"><span class="num">3</span>Short Circuit and Charging</button>
+  </nav>
+
+  <main>
+    <!-- 1. V = ε − Ir as the external resistance changes -->
+    <section class="act" id="act-terminal" role="tabpanel">
+      <div class="stage">
+        <canvas id="c-terminal" aria-label="A cell drawn as an emf with an internal resistance inside a dashed box, connected to a rheostat, an ammeter, a switch and a voltmeter across its terminals."></canvas>
+        <p class="hint">Change R, or tap the switch to open it</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Cell and circuit</h2>
+          <label class="field">EMF of the cell ε <output id="t-E-out"></output>
+            <input type="range" id="t-E" min="1" max="12" step="0.5" value="6">
+          </label>
+          <label class="field">Internal resistance r <output id="t-r-out"></output>
+            <input type="range" id="t-r" min="0" max="5" step="0.1" value="1">
+          </label>
+          <label class="field">External resistance R <output id="t-R-out"></output>
+            <input type="range" id="t-R" min="0.5" max="40" step="0.5" value="5">
+          </label>
+          <label class="check"><input type="checkbox" id="t-K" checked> Switch K closed</label>
+        </div>
+        <div class="card readout">
+          <h2>Meter readings</h2>
+          <div class="row"><span>Current I (ammeter)</span><b id="t-I"></b></div>
+          <div class="row total"><span>Terminal voltage V (voltmeter)</span><b id="t-V"></b></div>
+          <div class="row"><span>Volts lost inside the cell, Ir</span><b id="t-Ir"></b></div>
+          <div class="row"><span>Power to R, I²R</span><b id="t-PR"></b></div>
+          <div class="row"><span>Power wasted in r, I²r</span><b id="t-Pr"></b></div>
+          <div class="formula" id="t-formula"></div>
+        </div>
+        <div class="card note"><h3>What's happening?</h3><p id="t-explain"></p></div>
+      </aside>
+    </section>
+
+    <!-- 2. V–I graph of a mystery cell from recorded readings -->
+    <section class="act" id="act-vi" role="tabpanel" hidden>
+      <div class="stage">
+        <canvas id="c-vi" aria-label="A mystery cell connected to a rheostat with an ammeter and a voltmeter, and a graph of terminal voltage against current."></canvas>
+        <p class="hint">Change R and record readings</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Experiment</h2>
+          <ol class="steps" id="i-steps">
+            <li>Set the rheostat and record a reading</li>
+            <li>Record at least three readings over a wide range of R</li>
+            <li>Read ε and r off the graph, then reveal the truth</li>
+          </ol>
+          <label class="field" style="margin-top:12px">Rheostat R <output id="i-R-out"></output>
+            <input type="range" id="i-R" min="0.5" max="30" step="0.5" value="10">
+          </label>
+          <div class="btns">
+            <button id="i-rec" class="primary">Record reading</button>
+            <button id="i-new">New mystery cell</button>
+            <button id="i-clear" class="ghost">Clear</button>
+          </div>
+          <label class="check"><input type="checkbox" id="i-show"> Reveal the true ε and r</label>
+        </div>
+        <div class="card readout">
+          <h2>Readings and graph</h2>
+          <div class="row"><span>Ammeter I</span><b id="i-I"></b></div>
+          <div class="row"><span>Voltmeter V</span><b id="i-V"></b></div>
+          <div class="row total"><span>ε from the graph (V-intercept)</span><b id="i-E"></b></div>
+          <div class="row total"><span>r from the graph (−slope)</span><b id="i-r"></b></div>
+          <div id="i-table" class="sub">No readings yet.</div>
+        </div>
+        <div class="card note"><h3>What's happening?</h3><p id="i-explain"></p></div>
+      </aside>
+    </section>
+
+    <!-- 3. Short circuit (I = ε/r) and charging (V = ε + Ir) -->
+    <section class="act" id="act-short" role="tabpanel" hidden>
+      <div class="stage">
+        <canvas id="c-short" aria-label="A cell with internal resistance connected to a load, a short-circuit wire or a charger, with a graph of terminal voltage against current."></canvas>
+        <p class="hint">Pick a mode: load, short circuit or charging</p>
+      </div>
+      <aside class="panel">
+        <div class="card">
+          <h2>Cell</h2>
+          <div class="chips" id="s-pre">
+            <button data-e="1.5" data-r="0.5">Dry cell 1.5 V, 0.5 Ω</button>
+            <button data-e="12" data-r="0.05">Car battery 12 V, 0.05 Ω</button>
+          </div>
+          <label class="field">EMF ε <output id="s-E-out"></output>
+            <input type="range" id="s-E" min="1.5" max="12" step="0.5" value="6">
+          </label>
+          <label class="field">Internal resistance r <output id="s-r-out"></output>
+            <input type="range" id="s-r" min="0.05" max="5" step="0.05" value="1">
+          </label>
+        </div>
+        <div class="card">
+          <h2>Connect the cell to</h2>
+          <div class="seg" id="s-mode">
+            <button data-v="load" aria-pressed="true">A load R</button>
+            <button data-v="short">Short circuit</button>
+            <button data-v="charge">A charger</button>
+          </div>
+          <label class="field" id="s-R-box">Resistance R <output id="s-R-out"></output>
+            <input type="range" id="s-R" min="0.5" max="20" step="0.5" value="5">
+          </label>
+          <label class="field" id="s-C-box">Charger emf E<sub>c</sub> <output id="s-C-out"></output>
+            <input type="range" id="s-C" min="1.5" max="18" step="0.5" value="9">
+          </label>
+        </div>
+        <div class="card readout">
+          <h2>Readings</h2>
+          <div class="row"><span>Current I</span><b id="s-I"></b></div>
+          <div class="row total"><span>Terminal voltage V</span><b id="s-V"></b></div>
+          <div class="row"><span>Heat produced inside the cell, I²r</span><b id="s-H"></b></div>
+          <div class="formula" id="s-formula"></div>
+        </div>
+        <div class="card note"><h3>What's happening?</h3><p id="s-explain"></p></div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="keys">
+    <span><i class="dot p"></i> moving charges show the conventional current</span>
+    <span>V = ε − Ir · I = ε/(R + r)</span>
+    <span>dashed box = a real cell: emf ε and internal resistance r</span>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/circuit.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/vi.js"></script>
+  <script src="js/short.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

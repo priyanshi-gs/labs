@@ -1,0 +1,19 @@
+{
+  "slug": "microorganisms-around-us-c8",
+  "title": "Microorganisms around us",
+  "description": "Explore microorganisms around us through an interactive 3D Class 8 Biology model.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+    "topicNo": 3,
+    "topic": "Microorganisms around us"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}

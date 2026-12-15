@@ -1,0 +1,29 @@
+{
+  "slug": "ohm-s-law-c10",
+  "title": "Ohm's law",
+  "description": "Explore Ohm's law through an interactive Class 10 Physics model.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 11,
+    "chapter": "Electricity",
+    "topicNo": 4,
+    "topic": "Ohm's law"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Ohm's law Explorer",
+    "description": "Demonstrate your understanding of Ohm's law.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore Ohm's law",
+    "Adjust values for Ohm's law",
+    "Compare settings for Ohm's law"
+  ]
+}

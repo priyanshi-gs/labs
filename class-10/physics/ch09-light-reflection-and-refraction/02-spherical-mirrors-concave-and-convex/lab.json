@@ -1,0 +1,30 @@
+{
+  "slug": "spherical-mirrors-concave-and-convex-c10",
+  "title": "Spherical mirrors: concave and convex",
+  "description": "Explore image formation by concave and convex spherical mirrors using the mirror equation and Cartesian sign convention.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Light – Reflection and Refraction",
+    "topicNo": 2,
+    "topic": "Spherical mirrors: concave and convex"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore image formation by concave and convex mirrors",
+    "Change object distance and focal length",
+    "Record calculated image distance and magnification for trials"
+  ],
+  "dataNote": "Values are calculated for ideal spherical mirrors using the paraxial approximation and Cartesian sign convention; they are not physical measurements.",
+  "badge": {
+    "name": "Spherical Mirrors Explorer",
+    "description": "Explore image formation by concave and convex spherical mirrors.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  }
+}

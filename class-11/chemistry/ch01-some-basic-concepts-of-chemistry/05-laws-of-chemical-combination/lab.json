@@ -1,0 +1,29 @@
+{
+  "slug": "laws-of-chemical-combination-c11",
+  "title": "Laws of chemical combination",
+  "description": "Explore laws of chemical combination: adjust the controls, observe how chemical quantities or particles respond, and compare the result with the governing relation.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part I",
+    "chapterNo": 1,
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topicNo": 5,
+    "topic": "Laws of chemical combination"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Some Basic Concepts of Chemistry Explorer",
+    "description": "Explore Laws of chemical combination with its interactive chemical model.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore the model",
+    "Compare the result",
+    "Predict from the relation"
+  ]
+}

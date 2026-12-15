@@ -1,0 +1,30 @@
+{
+  "slug": "reflex-action-and-reflex-arc-c10",
+  "title": "Reflex action and reflex arc",
+  "description": "Trace a nerve impulse along the reflex arc (receptor, sensory neuron, relay neuron in the spinal cord, motor neuron, muscle) as a hand touches a hot plate, and compare reflex time with the slower response through the brain.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "Control and Coordination",
+    "topicNo": 2,
+    "topic": "Reflex action and reflex arc"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Reflex action and reflex arc Explorer",
+    "description": "Demonstrate your understanding of Reflex action and reflex arc.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Change the hot plate temperature to see when pain receptors trigger a reflex",
+    "Vary nerve impulse speed and distance to calculate reflex and voluntary response times",
+    "Block the spinal cord relay to see why reflexes protect the body",
+    "Predict and record how halving nerve speed changes reflex time"
+  ]
+}

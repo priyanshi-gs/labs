@@ -1,0 +1,29 @@
+{
+  "slug": "atomic-spectra-c12",
+  "title": "Atomic spectra",
+  "description": "Compare continuous spectra with discrete emission lines produced by transitions between quantised energy levels.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I & II",
+    "chapterNo": 12,
+    "chapter": "Atoms",
+    "topicNo": 2,
+    "topic": "Atomic spectra"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Atomic Spectrum Explorer",
+    "description": "Compare continuous spectra with discrete emission lines produced by transitions between quantised energy levels.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Choose a spectrum type",
+    "Change transition energy",
+    "Observe emitted photon"
+  ]
+}

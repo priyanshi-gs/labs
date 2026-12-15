@@ -1,0 +1,19 @@
+{
+  "slug": "avoiding-harmful-substances-c7",
+  "title": "Avoiding harmful substances",
+  "description": "Explore avoiding harmful substances through an interactive 3D Class 7 Biology model.",
+  "subject": "Biology",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Adolescence: A Stage of Growth and Change",
+    "topicNo": 7,
+    "topic": "Avoiding harmful substances"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}

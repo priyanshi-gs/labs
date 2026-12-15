@@ -1,0 +1,29 @@
+{
+  "slug": "image-formation-by-lenses-c10",
+  "title": "Image formation by lenses",
+  "description": "Explore Image formation by lenses through an interactive Class 10 Physics model.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Light – Reflection and Refraction",
+    "topicNo": 9,
+    "topic": "Image formation by lenses"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Image formation by lenses Explorer",
+    "description": "Demonstrate your understanding of Image formation by lenses.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore Image formation by lenses",
+    "Adjust values for Image formation by lenses",
+    "Compare settings for Image formation by lenses"
+  ]
+}

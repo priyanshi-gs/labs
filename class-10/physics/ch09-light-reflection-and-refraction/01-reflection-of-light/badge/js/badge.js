@@ -1,0 +1,1 @@
+BADGE.create({title:"REFLECTION OF LIGHT",chapter:9,topic:1,class:10,subject:"Physics",backLines:["Law of reflection","i = r"],formula:"i = r · CLASS 10",particles:'mixed',emblem:function(ctx,p,H){var C=H.C;H.line([[C,C-190],[C,C+190]],p.line,12);H.line([[C-180,C],[C+180,C]],p.line,3);H.arrow(C-145,C-145,C,C,p.pos,12);H.arrow(C,C,C+145,C-145,p.neg,12);H.sphere(C,C,25,0);}});

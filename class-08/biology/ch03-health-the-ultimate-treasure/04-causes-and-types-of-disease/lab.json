@@ -1,0 +1,19 @@
+{
+  "slug": "causes-and-types-of-disease-c8",
+  "title": "Causes and types of disease",
+  "description": "Explore causes and types of disease through an interactive 3D Class 8 Biology model.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Health: The Ultimate Treasure",
+    "topicNo": 4,
+    "topic": "Causes and types of disease"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}

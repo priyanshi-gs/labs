@@ -1,0 +1,29 @@
+{
+  "slug": "nutrition-autotrophic-photosynthesis-and-heterotrophic-c10",
+  "title": "Nutrition — autotrophic and heterotrophic",
+  "description": "Explore photosynthesis in green plants and how heterotrophs obtain and use food.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Life Processes",
+    "topicNo": 2,
+    "topic": "Nutrition: autotrophic photosynthesis and heterotrophic nutrition"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Nutrition Explorer",
+    "description": "Explain photosynthesis and trace the steps of heterotrophic nutrition.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore the inputs and products of photosynthesis",
+    "Investigate how light, carbon dioxide and water affect photosynthesis",
+    "Compare nutrition in plants, humans and Amoeba"
+  ]
+}

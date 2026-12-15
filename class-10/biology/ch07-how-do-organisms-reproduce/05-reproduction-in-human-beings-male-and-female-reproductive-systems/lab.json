@@ -1,0 +1,30 @@
+{
+  "slug": "reproduction-in-human-beings-male-and-female-reproductive-systems-c10",
+  "title": "Reproduction in human beings — male and female reproductive systems",
+  "description": "Trace sperm from testes through vas deferens and urethra, and the egg from ovary to oviduct; step through the 28-day cycle to see the uterine lining thicken, fertilisation and implantation, or menstruation when the egg is not fertilised.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "How do Organisms Reproduce?",
+    "topicNo": 5,
+    "topic": "Reproduction in human beings — male and female reproductive systems"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Reproduction in human beings — male and female reproductive systems Explorer",
+    "description": "Demonstrate your understanding of Reproduction in human beings — male and female reproductive systems.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Label the testes, vas deferens, urethra, glands, ovaries, oviducts, uterus, cervix and vagina",
+    "Calculate sperm released from concentration and volume and see how many reach the oviduct",
+    "Step through the menstrual cycle and watch the uterine lining and ovulation",
+    "Predict and test what happens to the lining with and without fertilisation"
+  ]
+}

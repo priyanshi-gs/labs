@@ -1,0 +1,19 @@
+{
+  "slug": "the-cell-basic-unit-of-life-c8",
+  "title": "The cell: basic unit of life",
+  "description": "Explore the cell — basic unit of life through an interactive 3D Class 8 Biology model.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+    "topicNo": 1,
+    "topic": "The cell — basic unit of life"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}

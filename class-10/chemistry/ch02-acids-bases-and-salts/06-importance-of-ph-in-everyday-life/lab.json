@@ -1,0 +1,30 @@
+{
+  "slug": "importance-of-ph-in-everyday-life-c10",
+  "title": "Importance of pH in everyday life",
+  "description": "Neutralise excess acid in five everyday situations (indigestion, tooth decay, acidic soil, bee sting, acid rain in a lake) and watch the pH and universal-indicator colour change on the logarithmic pH scale.",
+  "subject": "Chemistry",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 2,
+    "chapter": "Acids, Bases and Salts",
+    "topicNo": 6,
+    "topic": "Importance of pH in everyday life"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Importance of pH in everyday life Explorer",
+    "description": "Demonstrate your understanding of Importance of pH in everyday life.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Choose an everyday situation and set its starting pH",
+    "Add a mild base (antacid, toothpaste, lime, baking soda, limestone) and bring the pH into the safe range",
+    "Use pH = −log₁₀[H⁺] to see that each pH unit is a tenfold change in [H⁺]",
+    "Predict and record how pH changes as the dose of base is doubled, including an overdose"
+  ]
+}

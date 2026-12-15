@@ -1,0 +1,11 @@
+Model Information:
+* title:	Smooth Muscle Cell
+* source:	https://sketchfab.com/3d-models/smooth-muscle-cell-1525fe1477e34d578836236c6a14f5cf
+* author:	_Bonehead14 (https://sketchfab.com/_Bonehead14)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Smooth Muscle Cell" (https://sketchfab.com/3d-models/smooth-muscle-cell-1525fe1477e34d578836236c6a14f5cf) by _Bonehead14 (https://sketchfab.com/_Bonehead14) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

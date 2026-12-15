@@ -1,0 +1,18 @@
+name: Check labs
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lab layout and self-contained rules
+        run: node tools/check-labs.js
+      - name: LABS.md is up to date
+        run: node tools/catalogue.js --check
+      - name: Kit drift report (informational)
+        run: node tools/sync-kit.js

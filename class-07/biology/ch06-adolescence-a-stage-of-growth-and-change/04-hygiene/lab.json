@@ -1,0 +1,19 @@
+{
+  "slug": "hygiene-c7",
+  "title": "Hygiene in adolescence",
+  "description": "Explore hygiene through an interactive 3D Class 7 Biology model.",
+  "subject": "Biology",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Adolescence: A Stage of Growth and Change",
+    "topicNo": 4,
+    "topic": "Hygiene"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}

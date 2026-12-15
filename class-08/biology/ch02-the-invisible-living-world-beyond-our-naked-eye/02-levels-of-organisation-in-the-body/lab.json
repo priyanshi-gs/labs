@@ -1,0 +1,19 @@
+{
+  "slug": "levels-of-organisation-in-the-body-c8",
+  "title": "Levels of organisation in the body",
+  "description": "Explore levels of organisation in the body through an interactive 3D Class 8 Biology model.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+    "topicNo": 2,
+    "topic": "Levels of organisation in the body"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}

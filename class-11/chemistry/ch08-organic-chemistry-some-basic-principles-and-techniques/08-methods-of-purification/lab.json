@@ -1,0 +1,29 @@
+{
+  "slug": "methods-of-purification-c11",
+  "title": "Methods of purification",
+  "description": "Explore methods of purification: adjust the controls, observe how chemical quantities or particles respond, and compare the result with the governing relation.",
+  "subject": "Chemistry",
+  "class": 11,
+  "curriculum": {
+    "book": "Chemistry Part II",
+    "chapterNo": 8,
+    "chapter": "Organic Chemistry – Some Basic Principles and Techniques",
+    "topicNo": 8,
+    "topic": "Methods of purification"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Organic Chemistry – Some Basic Principles and Techniques Explorer",
+    "description": "Explore Methods of purification with its interactive chemical model.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore the model",
+    "Compare the result",
+    "Predict from the relation"
+  ]
+}

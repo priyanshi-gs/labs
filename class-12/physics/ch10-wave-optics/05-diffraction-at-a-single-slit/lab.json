@@ -1,0 +1,29 @@
+{
+  "slug": "diffraction-at-a-single-slit-c12",
+  "title": "Diffraction at a single slit",
+  "description": "Observe how a single slit spreads light and how slit width changes the central maximum.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I & II",
+    "chapterNo": 10,
+    "chapter": "Wave Optics",
+    "topicNo": 5,
+    "topic": "Diffraction at a single slit"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Diffraction Explorer",
+    "description": "Observe how a single slit spreads light and how slit width changes the central maximum.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Change slit width",
+    "Change wavelength",
+    "Compare the intensity pattern"
+  ]
+}

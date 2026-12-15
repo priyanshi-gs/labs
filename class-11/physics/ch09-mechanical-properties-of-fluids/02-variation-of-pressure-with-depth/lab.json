@@ -1,0 +1,29 @@
+{
+  "slug": "variation-of-pressure-with-depth-c11",
+  "title": "Variation of pressure with depth",
+  "description": "Lower the sensor and watch gauge pressure rise linearly with fluid depth.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 9,
+    "chapter": "Mechanical Properties of Fluids",
+    "topicNo": 2,
+    "topic": "Variation of pressure with depth"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Variation Of Pressure With Depth Explorer",
+    "description": "Complete the interactive Variation of pressure with depth model and interpret its measurable results.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Hydrostatic depth tank",
+    "Measure: P_g = ρgh",
+    "Change a parameter and predict its effect"
+  ]
+}

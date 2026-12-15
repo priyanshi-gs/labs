@@ -1,0 +1,19 @@
+{
+  "slug": "recognising-illness-c8",
+  "title": "Recognising illness",
+  "description": "Explore recognising illness through an interactive 3D Class 8 Biology model.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 3,
+    "chapter": "Health: The Ultimate Treasure",
+    "topicNo": 3,
+    "topic": "Recognising illness"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "cells-emf-and-internal-resistance-c12",
+  "title": "Cells, EMF and Internal Resistance",
+  "description": "Open a cell up into an emf and an internal resistance and watch the terminal voltage V = ε − Ir fall as the current grows, find the emf and internal resistance of a mystery cell from the V–I graph of your own readings, then short-circuit a cell and charge it to see V = 0 and V = ε + Ir.",
+  "subject": "Physics",
+  "class": 12,
+  "curriculum": {
+    "book": "Physics Part I & II",
+    "chapterNo": 3,
+    "chapter": "Current Electricity",
+    "topicNo": 6,
+    "topic": "Cells, emf and internal resistance"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "EMF Explorer",
+    "description": "Can explain emf and internal resistance, use I = ε/(R + r) and V = ε − Ir, read ε and r off a cell's V–I graph, and find the short-circuit current ε/r and the charging voltage ε + Ir.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Terminal voltage: I = ε/(R + r) and V = ε − Ir as the external resistance R changes; V = ε on open circuit",
+    "V–I graph of a mystery cell from recorded readings: the V-intercept is ε and the slope is −r",
+    "Short circuit and charging: I = ε/r with V = 0, and V = ε + Ir when a charger drives current into the cell"
+  ]
+}

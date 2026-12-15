@@ -1,0 +1,29 @@
+{
+  "slug": "transport-in-plants-xylem-phloem-transpiration-c10",
+  "title": "Transport in plants — xylem, phloem, transpiration",
+  "description": "Explore Transport in plants — xylem, phloem, transpiration through an interactive Class 10 Biology model.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 5,
+    "chapter": "Life Processes",
+    "topicNo": 7,
+    "topic": "Transport in plants — xylem, phloem, transpiration"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Transport in plants — xylem, phloem, transpiration Explorer",
+    "description": "Demonstrate your understanding of Transport in plants — xylem, phloem, transpiration.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Explore Transport in plants — xylem, phloem, transpiration",
+    "Adjust values for Transport in plants — xylem, phloem, transpiration",
+    "Compare settings for Transport in plants — xylem, phloem, transpiration"
+  ]
+}

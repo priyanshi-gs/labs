@@ -1,0 +1,29 @@
+{
+  "slug": "standing-waves-and-normal-modes-c11",
+  "title": "Standing waves and normal modes",
+  "description": "Change the mode number and see nodes and antinodes appear on a fixed string.",
+  "subject": "Physics",
+  "class": 11,
+  "curriculum": {
+    "book": "Physics Part II",
+    "chapterNo": 14,
+    "chapter": "Waves",
+    "topicNo": 6,
+    "topic": "Standing waves and normal modes"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Standing Waves And Normal Modes Explorer",
+    "description": "Complete the interactive Standing waves and normal modes model and interpret its measurable results.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Standing-wave mode finder",
+    "Measure: L = nλ/2",
+    "Change a parameter and predict its effect"
+  ]
+}

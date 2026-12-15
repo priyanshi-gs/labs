@@ -1,0 +1,19 @@
+{
+  "slug": "how-humans-and-microbes-are-connected-c8",
+  "title": "How humans and microbes are connected",
+  "description": "Explore how humans and microbes are connected through an interactive 3D Class 8 Biology model.",
+  "subject": "Biology",
+  "class": 8,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 2,
+    "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+    "topicNo": 4,
+    "topic": "How humans and microbes are connected"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}

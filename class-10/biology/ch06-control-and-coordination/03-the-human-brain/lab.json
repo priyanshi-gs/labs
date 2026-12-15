@@ -1,0 +1,29 @@
+{
+  "slug": "the-human-brain-c10",
+  "title": "The human brain",
+  "description": "Explore a labelled model of the human brain: choose an activity to see whether the cerebrum, hypothalamus, midbrain, cerebellum or medulla controls it, and time the nerve impulse from receptor to brain to effector.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 6,
+    "chapter": "Control and Coordination",
+    "topicNo": 3,
+    "topic": "The human brain"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "The human brain Explorer",
+    "description": "Demonstrate your understanding of The human brain.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Match activities such as thinking, balance, salivation and pupil reflex to the forebrain, midbrain or hindbrain",
+    "Change nerve conduction speed and path length to calculate impulse travel time",
+    "Predict and record which brain part controls each activity, comparing voluntary and involuntary actions"
+  ]
+}

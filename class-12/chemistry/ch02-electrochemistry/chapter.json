@@ -1,0 +1,24 @@
+{
+  "slug": "electrochemistry-c12",
+  "title": "Electrochemistry",
+  "description": "Interactive Chemistry labs for the ten Electrochemistry topics in the NCERT roadmap.",
+  "subject": "Chemistry",
+  "class": 12,
+  "curriculum": {
+    "book": "Chemistry Part I & II",
+    "chapterNo": 2,
+    "chapter": "Electrochemistry",
+    "topics": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  }
+}

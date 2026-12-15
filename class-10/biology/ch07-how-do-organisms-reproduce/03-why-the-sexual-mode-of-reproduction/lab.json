@@ -1,0 +1,29 @@
+{
+  "slug": "why-the-sexual-mode-of-reproduction-c10",
+  "title": "Why the sexual mode of reproduction",
+  "description": "Compare asexual and sexual reproduction: see how DNA copying errors and the fusion of gametes (n + n = 2n) create variation, and how that variation decides whether a population survives a sudden rise in temperature.",
+  "subject": "Biology",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 7,
+    "chapter": "How do Organisms Reproduce?",
+    "topicNo": 3,
+    "topic": "Why the sexual mode of reproduction"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Why the sexual mode of reproduction Explorer",
+    "description": "Demonstrate your understanding of Why the sexual mode of reproduction.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Switch between asexual and sexual reproduction and compare the variation among offspring",
+    "Change the DNA copying error rate and the water temperature to see how many offspring survive",
+    "Predict and test which population survives a rise to 34 °C, recording trials in a table"
+  ]
+}

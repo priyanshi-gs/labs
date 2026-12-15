@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab Layout Audit</title>
+  <style>
+    body { margin: 0; font: 13px system-ui, sans-serif; background: #e9edf3; color: #002147; }
+    header { position: sticky; top: 0; z-index: 2; background: #002147; color: #fff; padding: 8px 12px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+    header a { color: #FFC20E; }
+    #grid { display: flex; flex-wrap: wrap; gap: 10px; padding: 10px; }
+    .cell { background: #fff; border-radius: 8px; padding: 6px; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+    .cell p { margin: 0 0 4px; font-size: 11px; max-width: var(--cw); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .cell.bad { outline: 3px solid #DC143C; }
+    .frame { width: var(--cw); height: var(--ch); overflow: hidden; position: relative; }
+    .frame iframe { border: 0; transform-origin: 0 0; position: absolute; left: 0; top: 0; }
+    #log { white-space: pre-wrap; padding: 0 12px 20px; font: 12px ui-monospace, monospace; }
+  </style>
+</head>
+<body>
+  <header>
+    <b>Layout audit</b>
+    <span id="info"></span>
+    <a href="?w=375&h=812">mobile</a><a href="?w=768&h=1024">tablet</a><a href="?w=1366&h=768">laptop</a>
+  </header>
+  <div id="grid"></div>
+  <div id="log"></div>
+  <script>
+    // ?w=&h= viewport to emulate, ?scale= thumbnail scale, ?filter= substring of lab path, ?scroll=1 show whole page height
+    var q = new URLSearchParams(location.search);
+    var W = +q.get('w') || 375, H = +q.get('h') || 812, S = +q.get('scale') || (W > 1000 ? 0.28 : W > 700 ? 0.33 : 0.42);
+    var filter = q.get('filter') || '', full = q.get('scroll') === '1';
+    document.getElementById('info').textContent = W + '×' + H + ' at ' + S + '×' + (filter ? ' · filter "' + filter + '"' : '');
+    var grid = document.getElementById('grid'), log = document.getElementById('log');
+    var sleep = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+
+    async function links(path) {
+      var html = await (await fetch(path)).text();
+      return Array.from(html.matchAll(/href="([^"]+\/)"/g)).map(function (m) { return m[1]; });
+    }
+    async function findLabs(path, out) {
+      for (var p of await links(path)) {
+        if (p.indexOf('/tools/') >= 0 || p.indexOf('/.') >= 0) continue;
+        var r = await fetch(p + 'lab.json');
+        if (r.ok) out.push(p); else await findLabs(p, out);
+      }
+      return out;
+    }
+
+    function cell(label) {
+      var c = document.createElement('div'); c.className = 'cell';
+      var ch = full ? H * 2.2 : H;
+      c.style.setProperty('--cw', W * S + 'px'); c.style.setProperty('--ch', ch * S + 'px');
+      c.innerHTML = '<p></p><div class="frame"></div>';
+      c.querySelector('p').textContent = label;
+      var f = document.createElement('iframe');
+      f.style.width = W + 'px'; f.style.height = ch + 'px'; f.style.transform = 'scale(' + S + ')';
+      c.querySelector('.frame').appendChild(f);
+      grid.appendChild(c);
+      return { cell: c, frame: f };
+    }
+
+    (async function () {
+      var labs = (await findLabs('/', [])).filter(function (p) { return p.indexOf(filter) >= 0; });
+      var problems = 0;
+      for (var lab of labs) {
+        var name = lab.split('/').filter(Boolean).slice(-2).join('/');
+        var first = cell(name + ' · loading');
+        first.frame.src = lab + 'simulation/?nosandbox=1';
+        await new Promise(function (r) { first.frame.onload = r; });
+        await sleep(400);
+        var doc = first.frame.contentDocument, tabs = Array.from(doc.querySelectorAll('.tabs [data-tab]'));
+        for (var i = 0; i < tabs.length; i++) {
+          var c = i === 0 ? first : cell('');
+          if (i > 0) {
+            c.frame.src = lab + 'simulation/?nosandbox=1';
+            await new Promise(function (r) { c.frame.onload = r; });
+            await sleep(300);
+          }
+          var d = c.frame.contentDocument, win = c.frame.contentWindow;
+          d.querySelectorAll('.tabs [data-tab]')[i].click();
+          await sleep(700);
+          var sw = d.documentElement.scrollWidth, wide = [];
+          d.querySelectorAll('body *').forEach(function (el) {
+            var r = el.getBoundingClientRect();
+            if (r.width && (r.right > win.innerWidth + 1) && !el.closest('.tabs')) wide.push(el.tagName.toLowerCase() + (el.id ? '#' + el.id : el.className && typeof el.className === 'string' ? '.' + el.className.split(' ')[0] : '') + ' →' + Math.round(r.right));
+          });
+          var stage = d.querySelector('.act:not([hidden]) .stage'), sr = stage && stage.getBoundingClientRect();
+          var label = name + ' · ' + (i + 1) + ' ' + tabs[i].textContent.replace(/^\s*\d+\s*/, '').trim() + (sr ? ' · stage ' + Math.round(sr.width) + '×' + Math.round(sr.height) : '');
+          c.cell.querySelector('p').textContent = label;
+          if (sw > win.innerWidth || wide.length) {
+            problems++; c.cell.classList.add('bad');
+            log.textContent += 'OVERFLOW ' + label + ' scrollWidth=' + sw + ' ' + wide.slice(0, 4).join(', ') + '\n';
+          }
+        }
+      }
+      log.textContent += 'DONE ' + labs.length + ' labs, ' + problems + ' with horizontal overflow at ' + W + '×' + H + '\n';
+      document.title = 'AUDIT DONE';
+    })();
+  </script>
+</body>
+</html>

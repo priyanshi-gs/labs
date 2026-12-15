@@ -1,0 +1,30 @@
+{
+  "slug": "reflection-of-light-c10",
+  "title": "Reflection of light",
+  "description": "Investigate reflection from a plane mirror using the law of reflection and calculated angle data.",
+  "subject": "Physics",
+  "class": 10,
+  "curriculum": {
+    "book": "Science",
+    "chapterNo": 9,
+    "chapter": "Light – Reflection and Refraction",
+    "topicNo": 1,
+    "topic": "Reflection of light"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "badge": {
+    "name": "Reflection of Light Explorer",
+    "description": "Apply the laws of reflection and interpret angle measurements.",
+    "viewerFolder": "badge",
+    "entry": "index.html"
+  },
+  "activities": [
+    "Change the angle of incidence and trace the reflected ray",
+    "Compare the measured angles of incidence and reflection",
+    "Record calculated angle pairs and identify the pattern"
+  ],
+  "dataNote": "Angle values are ideal geometric calculations from the law of reflection (r = i), not physical instrument measurements."
+}

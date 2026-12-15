@@ -1,0 +1,19 @@
+{
+  "slug": "nutrition-c7",
+  "title": "Nutrition in adolescence",
+  "description": "Explore nutrition through an interactive 3D Class 7 Biology model.",
+  "subject": "Biology",
+  "class": 7,
+  "curriculum": {
+    "book": "Curiosity",
+    "chapterNo": 6,
+    "chapter": "Adolescence: A Stage of Growth and Change",
+    "topicNo": 3,
+    "topic": "Nutrition"
+  },
+  "simulation": {
+    "folder": "simulation",
+    "entry": "index.html"
+  },
+  "activities": []
+}
